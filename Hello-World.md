@@ -42,10 +42,16 @@ Back into your scene hierarchy, select the character and add the QuickUnityVR co
 Drag and drop the prefab pf_Mirror into the scene. 
 
 Last but not least, remove the Main Camera object that is automatically created in SampleScene. Save the changes.  
-Run the Scene
-If you have the Oculus Link enabled, you can now press play on the editor to start the scene. On the contrary, you have to build the apk and upload it into your Oculus Quest. To do so, first go to File > Build Settings and add the current scene. 
+
+# Run the Scene
+
+If you have the Oculus Link enabled, you can now press play on the editor to start the scene. On the contrary, you have to build the apk and upload it into your Oculus Quest. To do so, first go to _File > Build Settings_ and add the current scene. 
+
+15eSqKPo1Xs6TV_knC57fJFD7vkn_G0fV
 
 Make sure that your Oculus Quest is connected and detected by Unity. Check if you can see it in Run Device. The specific model and serial number depends on your own device. 
+
+
 
 Select Build and Run. If your Oculus Quest does not appears on the Run Device list, make sure that the device is on and properly connected into your computer, either directly to the graphics card on the USB-C port (if any) or using a USB-C to USB-3 cable and connected to a USB-3 port on your computer. 
 Once the application has started, press the Y button on your left controller to calibrate. 
