@@ -59,6 +59,7 @@ Make sure that your Oculus Quest is connected and detected by Unity. Check if yo
 
 [[img/00_HelloWorld/02_RunTheScene/01.png]]
 
-Select Build and Run. If your Oculus Quest does not appears on the Run Device list, make sure that the device is on and properly connected into your computer, either directly to the graphics card on the USB-C port (if any) or using a USB-C to USB-3 cable and connected to a USB-3 port on your computer. 
-Once the application has started, press the Y button on your left controller to calibrate. 
+Select _Build and Run_. If your Oculus Quest does not appears on the Run Device list, make sure that the device is on and properly connected into your computer, either directly to the graphics card on the USB-C port (if any) or using a USB-C to USB-3 cable and connected to a USB-3 port on your computer. 
+Once the application has started, press the _Y_ button on your left controller to calibrate. 
+
 You’re done!
