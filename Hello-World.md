@@ -7,27 +7,27 @@ In this tutorial we'll learn how to prepare our Unity project to work with Quick
 # Project Setup
 Use the Unity Hub to create a new empty project. 
 
-![image](https://drive.google.com/uc?export=view&id=1HxnNC_6kHYOxMoDX_41pFscWdFEGQMj5)
+[[img/00_HelloWorld/00_ProjectSetup/00.png]]
 
 Unity will automatically create and load a new empty project. Once the project is loaded, Go to _File > Build Settings_ and switch to _Android_ platform. Wait till the process is finished and the assets are reimported. 
 
-![image](https://drive.google.com/uc?export=view&id=11aFNKlS9z2gY_llE0sPdQ870empNsn8o)
+[[img/00_HelloWorld/00_ProjectSetup/01.png]]
 
 Next we have to install the XR Plugin for Unity. Go to _Edit > Project Settings > XR Plugin Management_ and click on _Install XR Plugin Management_. 
 
-![image](https://drive.google.com/uc?export=view&id=1HBvK0Xf7kW1RJe7GvxoWXb8KJt4AMmsV)
+[[img/00_HelloWorld/00_ProjectSetup/02.png]]
 
 Once the base XR Plugin Management is installed, select _Oculus_ to install the specific package on the _Android_ tab. 
 
-![image](https://drive.google.com/uc?export=view&id=1MVpBSssBoiwmJXd80XIes_IlpbvYkph7)
+[[img/00_HelloWorld/00_ProjectSetup/03.png]]
 
 Do the same on the _Desktop_ tab if you pretend to use the Oculus Link feature. 
 
-![image](https://drive.google.com/uc?export=view&id=13ryHixVp8qkJp1ZzqLRGCcmDDyhlMkrl)
+[[img/00_HelloWorld/00_ProjectSetup/04.png]]
 
 Now go to _Edit > Project Settings > Player_ and set _Minimum API level_ to 23. 
 
-![image](https://drive.google.com/uc?export=view&id=1R_tgaSStrXhRSuOTgionhJu5JUcfydfH)
+[[img/00_HelloWorld/00_ProjectSetup/05.png]]
 
 # Scene Setup
 
