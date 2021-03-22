@@ -49,8 +49,6 @@ Drag and drop the prefab pf_Mirror into the scene.
 
 [[img/00_HelloWorld/01_SceneSetup/03.png]]
 
-Last but not least, remove the Main Camera object that is automatically created in SampleScene. Save the changes.  
-
 # Run the Scene
 
 If you have the Oculus Link enabled, you can now press play on the editor to start the scene. On the contrary, you have to build the apk and upload it into your Oculus Quest. To do so, first go to _File > Build Settings_ and add the current scene. 
