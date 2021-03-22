@@ -45,7 +45,7 @@ Back into your scene hierarchy, select the character and add the _QuickUnityVR_ 
 
 [[img/00_HelloWorld/01_SceneSetup/02.png]]
 
-Drag and drop the prefab pf_Mirror into the scene. 
+Drag and drop the prefab _pf_Mirror_ into the scene. 
 
 [[img/00_HelloWorld/01_SceneSetup/03.png]]
 
