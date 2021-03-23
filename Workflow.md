@@ -90,16 +90,28 @@ Now modify the script, so the cube spawned appears in a random position inside a
 
 [[img/01_Workflow/07.png]]
 
-Now on the scene hierarchy, create a new child object of __StagesMain__. Name it Loop and add the component QuickStageLoop on it. Set the Num Iterations field to 5 and the Max Time Out field to -1. Finally, move the object SpawnCube to be child of Loop. 
+Now on the scene hierarchy, create a new child object of _`__StagesMain__`_. Name it _Loop_ and add the component _QuickStageLoop_ on it. Set the _Num Iterations_ field to 5 and the _Max Time Out_ field to -1. Finally, move the object _SpawnCube_ to be child of _Loop_. 
 
-Before pressing play, go to the SpawnCube stage and set the Max Time Out field back to 0, or it will never end and the loop will get stuck on this stage. 
+[[img/01_Workflow/08.png]]
+
+Before pressing play, go to the _SpawnCube_ stage and set the _Max Time Out_ field back to 0, or it will never end and the loop will get stuck on this stage. 
+
+[[img/01_Workflow/08a.png]]
 
 Now press play and you will see that the logic of SpawnCube is repeated 5 times. 
 
-Creating an if else block using QuickStages
-QuickStages can be also used to create an if else block. We will extend the example by adding a stage that will control if we spawn cubes or spheres depending on an attribute of that class. Create a new C# Script and name it StageCheckIsCube. Open this new script and make it a subclass of QuickStageCondition. In this case, it is mandatory to offer an implementation of the abstract member Condition. So do it as follows:
+# Creating an if else block using QuickStages
 
-On the scene hierarchy, create a new child of Loop and Name it CheckIsCube. Add the previously created component StageCheckIsCube. You will see that two child are automatically created, named __IF__ and __ELSE__. As you may guess, on the __IF__ branch we will set all the stages to be executed if the condition defined at StageCheckIsCube is true. On the contrary, the stages on the __ELSE__ branch will be executed. 
-So move the object SpawnCube into the __IF__ branch. Now we will create a new stage to have something to do in the __ELSE__ case. Following the same process that has been described before, create a new QuickStage that spawns a sphere instead of a cube. Add this component in a new child of the __ELSE__ object and name it SpawnSphere. The final hierarchy structure should look like this:
+_QuickStages_ can be also used to create an _if else_ block. We will extend the example by adding a stage that will control if we spawn cubes or spheres depending on an attribute of that class. Create a new _C# Script_ and name it _StageCheckIsCube_. Open this new script and make it a subclass of _QuickStageCondition_. In this case, it is mandatory to offer an implementation of the abstract member _Condition_. So do it as follows:
 
-Finally press play to test it. Now we have spawned spheres instead of cubes. This is because the setting IsCube is set to false. Change the value of Spawn Cubes attribute of the CheckIsCube stage on the inspector to test the other branch. If you have followed the steps correctly, now it should spawn spheres instead of cubes. 
+[[img/01_Workflow/11.png]]
+
+On the scene hierarchy, create a new child of _Loop_ and Name it _CheckIsCube_. Add the previously created component _StageCheckIsCube_. You will see that two childs are automatically created, named _`__IF__`_ and _`__ELSE__`_. As you may guess, on the _`__IF__`_ branch we will set all the stages to be executed if the condition defined at _StageCheckIsCube_ is true. On the contrary, the stages on the _`__ELSE__`_ branch will be executed. 
+
+So move the object _SpawnCube_ into the _`__IF__`_ branch. Now we will create a new stage to have something to do in the _`__ELSE__`_ case. Following the same process that has been described before, create a new _QuickStage_ that spawns a sphere instead of a cube. Add this component in a new child of the _`__ELSE__`_ object and name it _SpawnSphere_. The final hierarchy structure should look like this:
+
+[[img/01_Workflow/12.png]]
+
+Now press play. You'll see that nothing has changed. This is because the attribute _Spawn Cubes_ of _CheckIsCube_ is initialized to true by default, and the _'__IF__'_ branch is executed. Change the value of _Spawn Cubes_ on the inspector and press play again to test the other branch. 
+
+If you have followed the steps correctly, now it should spawn spheres instead of cubes. 
