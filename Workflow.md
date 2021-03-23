@@ -12,40 +12,59 @@ Also there is an event triggered before and after the execution of these 3 main 
 
 So let’s try it out. Create a new _GameObject_ on your scene and name it _GameManager_. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
 
+[[img/01_Workflow/00.png]]
 
+# QuickStages
 
-QuickStages
-We have seen previously that the logic of an application is subdivided into 3 main blocks: StagesPre, StagesMain and StagesPost. But what is exactly a Stage? A Stage (named QuickStage following the QuickVR naming convention) can be seen as each one of the steps into we can subdivide the logic of our application. Each one of this step can be arbitrary complex and is the decision and responsibility of the programmer to subdivide the logic into the appropriate number of QuickStages. 
-So let’s see a practical example. If you expand the GameManager object you will see that the following structure has been automatically created:
+We have seen previously that the logic of an application is subdivided into 3 main blocks: _StagesPre_, _StagesMain_ and _StagesPost_. But what is exactly a _Stage_? A _Stage_ (named _QuickStage_ following the QuickVR naming convention) can be seen as each one of the steps into we can subdivide the logic of our application. Each one of this step can be arbitrary complex and is the decision and responsibility of the programmer to subdivide the logic into the appropriate number of _QuickStages_.
+ 
+So let’s see a practical example. If you expand the _GameManager_ object you will see that the following structure has been automatically created:
 
-The GameObject __StagesPre__ is composed by the following stages:
-HMDAdjustment: Some text is displayed in order to verify that the HMD is correctly adjusted. 
-Calibration: The VR devices are calibrated taking the current direction that the participant is looking at as the forward vector reference. 
-FadeIn: The scene is faded-in gradually. 
-Next the stages on __StagesMain__ are executed. By default there is only one stage:
-DeleteMe: This is a dummy stage with no specific logic and that never ends. As the name indicates, you want to delete this GameObject and replace it with the QuickStages defining the main logic of your application. 
-Finally, the stages on __StagesPost__ are executed when the game is going to close. This happens when you press the Esc key or you manually call the Finish function in QuickBaseGameManager. By default it contains a single stage:
-FadeOut: The scene is gradually faded-out. 
+[[img/01_Workflow/00a.png]]
 
-The QuickBaseGameManager and QuickStages approach offers us a highly customizable workflow: 
-We can enable or disable stages by simply enabling or disabling the GameObject containing this stage. 
-We can change the order of execution of a stage by simply moving the GameObject on the Hierarchy at the corresponding desired position. 
-There are many stages already defined, like the ones used for the calibration, producing a fade of the screen, saving data, but also other types of stages that allows us to emulate an if or a loop. 
-You can easily create your own QuickStages by inheriting from an already defined QuickStage if you have to customize its behavior, or from QuickStageBase. In fact, all the stages inherit at some point from QuickStageBase. 
-There are 3 main functions that we have to take into consideration when creating a new QuickStage:
-Init: This function is called when the stage starts its execution. You want to set here any logic that is executed one time, when the stage starts. 
-CoUpdate: This is the main coroutine that you want to override and here is where you usually want to set the logic of this specific stage. When CoUpdate ends, the next function Finish is automatically called. As QuickStageBase inherits from MonoBehaviour, you can also control the logic of the stage in the Update, LateUpdate, FixedUpdate…But in this case, you are responsible of calling the function Finish when the logic of this stage is over, otherwise the control flow will remain on this stage. 
-Finish: This function is called when the stage finishes. This process is automatically done when CoUpdate ends, or called manually as explained previously. It basically ends the current stage and passes the flow control to the next stage in the hierarchy. 
+The GameObject _`__StagesPre__`_ is composed by the following stages:
 
-Creating a new QuickStage
-Let’s see a step by step example by adding something to do on __StagesMain__. Imagine that the logic of our application is as follows: “Wait for 3 seconds and then spawn a cube”. 
-So first of all, replace the DeleteMe GameObject in __StagesMain__ by a new GameObject and name it SpawnCube.
+* __HMDAdjustment:__ Some text is displayed in order to verify that the HMD is correctly adjusted. 
+* __Calibration:__ The VR devices are calibrated taking the current direction that the participant is looking at as the forward vector reference. 
+* __FadeIn:__ The scene is faded-in gradually. 
 
-Now add a new script component and name it StageSpawnCube. This will be a subclass of QuickStageBase.  
+Next the stages on _`__StagesMain__`_ are executed. By default there is only one stage:
 
-Set the attribute MaxTimeOut of this stage to -1. This will produce this stage to never end until we press Esc. At this point, your hierarchy should look like this:
+* __DeleteMe:__ This is a dummy stage with no specific logic and that never ends. As the name indicates, you want to delete this _GameObject_ and replace it with the _QuickStages_ defining the main logic of your application. 
 
-Now let’s implement the logic of this stage. We want to “wait for 3 seconds and then spawn a cube”. So override the coroutine CoUpdate of QuickStageBase as follows. 
+Finally, the stages on _`__StagesPost__`_ are executed when the game is going to close. This happens when you press the _Esc_ key or you manually call the _Finish_ function in _QuickBaseGameManager_. By default it contains a single stage:
+
+* __FadeOut:__ The scene is gradually faded-out. 
+
+The _QuickBaseGameManager_ and _QuickStages_ approach offers us a highly customizable workflow: 
+* We can enable or disable stages by simply enabling or disabling the GameObject containing this stage. 
+* We can change the order of execution of a stage by simply moving the GameObject on the Hierarchy at the corresponding desired position. 
+* There are many stages already defined, like the ones used for the calibration, producing a fade of the screen, saving data, but also other types of stages that allows us to emulate an if or a loop. 
+* We can easily create our own _QuickStages_ by inheriting from an already defined _QuickStage_ if we want to customize its behavior, or from _QuickStageBase_. In fact, all the stages inherit at some point from _QuickStageBase_. 
+
+There are 3 main functions that we have to take into consideration when creating a new _QuickStage_:
+
+* __Init:__ This function is called when the stage starts its execution. You want to set here any logic that is executed one time, when the stage starts. 
+* __CoUpdate:__ This is the main [coroutine](https://docs.unity3d.com/Manual/Coroutines.html) that you want to override and here is where you usually want to set the logic of this specific stage. When _CoUpdate_ ends, the next function _Finish_ is automatically called. As _QuickStageBase_ inherits from _MonoBehaviour_, you can also control the logic of the stage in the _Update_, _LateUpdate_, _FixedUpdate_…But in this case, you are responsible of calling the function _Finish_ when the logic of this stage is over, otherwise the control flow will remain on this stage. 
+* __Finish:__ This function is called when the stage finishes. This process is automatically done when CoUpdate ends, or called manually as explained previously. It basically ends the current stage and passes the flow control to the next stage in the hierarchy. 
+
+# Creating a new QuickStage
+
+Let’s see a step by step example by adding something to do on _`__StagesMain__`_. Imagine that the logic of our application is as follows: _“Wait for 3 seconds and then spawn a cube”_. 
+
+So first of all, replace the _DeleteMe GameObject_ in _`__StagesMain__`_ by a new _GameObject_ and name it _SpawnCube_.
+
+[[img/01_Workflow/01.png]]
+
+Now add a new script component and name it _StageSpawnCube_. This will be a subclass of _QuickStageBase_.  
+
+[[img/01_Workflow/02.png]]
+
+Set the attribute _MaxTimeOut_ of this stage to _-1_. This will produce this stage to never end until we press _Esc_. At this point, your hierarchy should look like this:
+
+Now let’s implement the logic of this stage. We want to “wait for 3 seconds and then spawn a cube”. So override the coroutine _CoUpdate_ of _QuickStageBase_ as follows. 
+
+[[img/01_Workflow/03.png]]
 
 Press play and you will see that the logic is executed correctly and a cube is spawned, after waiting for 3 seconds. 
 
