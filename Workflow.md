@@ -1,10 +1,17 @@
-QuickBaseGameManager
-The QuickVR library offers a tool to easily create and manipulate the workflow of our application. The QuickBaseGameManager is basically the main of our application, the entry point. It subdivides the logic of the application into 3 main blocks:
-The StagesPre contains the logic that has to be executed when the application starts, and before the main logic of the application. Here we typically want to calibrate the existing VR devices or make sure that the HMD is correctly adjusted so the user will see the scene clearly.
-The StagesMain contains the main logic of the scene, what the application has to do. 
-Finally, the StagesPost contains the logic that we want to execute just before closing the application. For example, here we want to save some data to the disk or to the cloud that we have acquired during the execution of the application. 
-Also there is an event triggered before and after the execution of these 3 main blocks, so for example, if we want to do an action just after the Stages Pre are finished, but before the Stages Main, we can do it by registering to the corresponding event. 
-So let’s try it out. Create a new GameObject on your scene and name it GameManager. Add the component QuickBaseGameManager. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
+# QuickBaseGameManager
+
+The QuickVR library offers a tool to easily create and manipulate the workflow of our application. The _QuickBaseGameManager_ is basically the main of our application, the entry point. It subdivides the logic of the application into 3 main blocks:
+
+The _StagesPre_ contains the logic that has to be executed when the application starts, and before the main logic of the application. Here we typically want to calibrate the existing VR devices or make sure that the HMD is correctly adjusted so the user will see the scene clearly.
+
+The _StagesMain_ contains the main logic of the scene, what the application has to do. 
+
+Finally, the _StagesPost_ contains the logic that we want to execute just before closing the application. For example, here we want to save some data to the disk or to the cloud that we have acquired during the execution of the application. 
+
+Also there is an event triggered before and after the execution of these 3 main blocks, so for example, if we want to do an action just after the _StagesPre_ are finished, but before the _StagesMain_, we can do it by registering to the corresponding event. 
+
+So let’s try it out. Create a new _GameObject_ on your scene and name it _GameManager_. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
+
 
 
 QuickStages
