@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Tutorials
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Hello World</li>
+      <li>Workflow</li>
     </ul>
 </li>
 </ul>
