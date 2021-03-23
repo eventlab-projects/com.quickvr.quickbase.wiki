@@ -62,22 +62,33 @@ Now add a new script component and name it _StageSpawnCube_. This will be a subc
 
 Set the attribute _MaxTimeOut_ of this stage to _-1_. This will produce this stage to never end until we press _Esc_. At this point, your hierarchy should look like this:
 
+[[img/01_Workflow/03.png]]
+
 Now let’s implement the logic of this stage. We want to “wait for 3 seconds and then spawn a cube”. So override the coroutine _CoUpdate_ of _QuickStageBase_ as follows. 
 
-[[img/01_Workflow/03.png]]
+[[img/01_Workflow/04.png]]
 
 Press play and you will see that the logic is executed correctly and a cube is spawned, after waiting for 3 seconds. 
 
-Creating a Loop using QuickStages
-Now suppose that you want to repeat this stage 5 times. Of course you could do a for loop in order to spawn 5 cubes, but let’s do it using stages, just to show the power of what can you do with this. 
-First of all, create two new public variables, one called _spawnCenter which will be a Transform, and another one called _spawnRadius of float type. 
+# Creating a Loop using QuickStages
 
-Back on the scene hierarchy, create a new child GameObject of SpawnCube. Name it SpawnCenter and drag it to the new Spawn Center field that has appeared in the component StageSpawnCube. 
+Now suppose that you want to repeat this stage 5 times. Of course you could do a _for loop_ in order to spawn 5 cubes, but let’s do it using stages, just to show the power of what can you do with this. 
+
+First of all, create two new public variables, one called _`_spawnCenter`_ which will be a _Transform_, and another one called _`_spawnRadius`_ of _float_ type. 
+
+[[img/01_Workflow/04a.png]]
+
+Back on the scene hierarchy, create a new child _GameObject_ of _SpawnCube_. Name it _SpawnCenter_ and drag it to the new _Spawn Center_ field that has appeared in the component _StageSpawnCube_. 
+
+[[img/01_Workflow/05.png]]
 
 Move the SpawnCenter object to (0, 1.5, 1). 
 
-Now modify the script, so the cube spawned appears in a random position inside a sphere with center at _spawnCenter and radius _spawnRadius. 
+[[img/01_Workflow/06.png]]
 
+Now modify the script, so the cube spawned appears in a random position inside a sphere with center at _`_spawnCenter`_ and radius _`_spawnRadius`_. 
+
+[[img/01_Workflow/07.png]]
 
 Now on the scene hierarchy, create a new child object of __StagesMain__. Name it Loop and add the component QuickStageLoop on it. Set the Num Iterations field to 5 and the Max Time Out field to -1. Finally, move the object SpawnCube to be child of Loop. 
 
