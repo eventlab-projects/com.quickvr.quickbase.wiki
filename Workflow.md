@@ -112,6 +112,6 @@ So move the object _SpawnCube_ into the _`__IF__`_ branch. Now we will create a 
 
 [[img/01_Workflow/12.png]]
 
-Now press play. You'll see that nothing has changed. This is because the attribute _Spawn Cubes_ of _CheckIsCube_ is initialized to true by default, and the _'__IF__'_ branch is executed. Change the value of _Spawn Cubes_ on the inspector and press play again to test the other branch. 
+Now press play. You'll see that nothing has changed. This is because the attribute _Spawn Cubes_ of _CheckIsCube_ is initialized to true by default, and the _`__IF__`_ branch is executed. Change the value of _Spawn Cubes_ on the inspector and press play again to test the other branch. 
 
 If you have followed the steps correctly, now it should spawn spheres instead of cubes. 
