@@ -1,5 +1,5 @@
 <ul>
-  <li>Tutorials
+  <li>[[Tutorials]]
     <ul>
       <li>[[Hello World]]</li>
       <li>[[Workflow]]</li>
