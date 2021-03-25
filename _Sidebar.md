@@ -9,6 +9,7 @@
     <ul>
     <li>[[QuickStageHMDAdjustment]]</li>
     <li>[[QuickStageCalibration]]</li>
+    <li>[[QuickStageFade]]</li>
     <li>[[QuickStageLoadSceneAdditive]]</li>
     </ul>
   </li>
