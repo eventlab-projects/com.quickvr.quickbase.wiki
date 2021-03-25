@@ -5,6 +5,7 @@
       <li>[[Workflow]]</li>
     </ul>
   </li>
+  <li>[[QuickBaseGameManager]]</li>
   <li>[[QuickStages]]
     <ul>
     <li>[[QuickStageBase]]</li>
