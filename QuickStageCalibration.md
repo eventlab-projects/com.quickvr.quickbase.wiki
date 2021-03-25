@@ -1,0 +1,1 @@
+The VR devices are calibrated taking the current direction that the participant is looking at as the forward vector reference.
