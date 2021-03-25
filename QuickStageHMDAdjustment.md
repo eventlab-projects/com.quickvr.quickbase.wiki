@@ -1,0 +1,1 @@
+Displays some text on the screen in front of the participant eyes. The user must adjust the HMD until he can read clearly the text displayed. 
