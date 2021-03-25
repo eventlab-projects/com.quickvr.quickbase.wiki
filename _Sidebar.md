@@ -7,6 +7,7 @@
   </li>
   <li>QuickStages
     <ul>
+    <li>[[QuickStageBase]]</li>
     <li>[[QuickStageHMDAdjustment]]</li>
     <li>[[QuickStageCalibration]]</li>
     <li>[[QuickStageFade]]</li>
