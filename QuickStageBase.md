@@ -15,7 +15,7 @@ Some times an stage requires some instructions for the user describing what he h
 
 * __Instructions Spanish__: The list of audio instructions to be played when the stage begins if the _PlayerPref Language_ has been set to SPANISH.
 * __Instructions English__: The list of audio instructions to be played when the stage begins if the _PlayerPref Language_ has been set to ENGLISH. 
-* __Instructions Audio Source__: Use this attribute to define a custom [_AudioSource_](https://docs.unity3d.com/ScriptReference/AudioSource.html)AudioSource to play the instructions. If you let it in blank, a default 2D _AudioSource_ will be used. This is useful for example, if you have another avatar in the scene with its own AudioSource that is giving the instructions to you. 
+* __Instructions Audio Source__: Use this attribute to define a custom [_AudioSource_](https://docs.unity3d.com/ScriptReference/AudioSource.html)to play the instructions. If you let it in blank, a default 2D _AudioSource_ will be used. This is useful for example, if you have another avatar in the scene with its own AudioSource that is giving the instructions to you. 
 * __Instructions Volume__: The volume of the instructions when played. 
 * __Instructions Time Pause__: The rest time from instruction to instruction. 
 
