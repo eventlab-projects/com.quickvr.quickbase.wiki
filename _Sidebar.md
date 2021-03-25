@@ -7,6 +7,7 @@
   </li>
   <li>QuickStages
     <ul>
+    <li>[[QuickStageHMDAdjustment]]</li>
     <li>[[QuickStageLoadSceneAdditive]]</li>
     </ul>
   </li>
