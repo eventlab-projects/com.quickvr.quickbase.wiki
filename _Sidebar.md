@@ -13,6 +13,7 @@
     <li>[[QuickStageLoadSceneAdditive]]</li>
     <li>[[QuickStageGroup]]</li>
     <li>[[QuickStageCondition]]</li>
+    <li>[[QuickStageLoop]]</li>
     </ul>
   </li>
 </ul>
