@@ -7,7 +7,7 @@
   </li>
   <li>QuickStages
     <ul>
-    <li>QuickStageLoadSceneAdditive</li>
+    <li>[[QuickStageLoadSceneAdditive]]</li>
     </ul>
   </li>
 </ul>
