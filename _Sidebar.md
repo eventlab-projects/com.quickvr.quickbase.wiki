@@ -5,7 +5,7 @@
       <li>[[Workflow]]</li>
     </ul>
   </li>
-  <li>QuickStages
+  <li>[[QuickStages]]
     <ul>
     <li>[[QuickStageBase]]</li>
     <li>[[QuickStageHMDAdjustment]]</li>
