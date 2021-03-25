@@ -1,0 +1,1 @@
+This stage emulates a _loop_ block. All the stages defined as child of a _QuickStageLoop_ will be executed __Num Iterations__ times. 
