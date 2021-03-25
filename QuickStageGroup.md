@@ -1,0 +1,1 @@
+This stage is used to group many stages together. This means that when the _Init()_ method of a _QuickStageGroup_ is called, it proceeds to execute all the stages defined on its childs. It is usefull to better organize the logic of our application. 
