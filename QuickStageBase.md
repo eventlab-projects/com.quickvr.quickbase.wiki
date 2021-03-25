@@ -1,0 +1,7 @@
+This is the base class of any _QuickStage_. Any new stage that we create must be a subclass of _QuickStageBase_, or another stage that at some point inherits from _QuickStageBase_. 
+
+There are 3 main functions that we have to take into consideration when creating a new _QuickStage_:
+
+* __Init:__ This function is called when the stage starts its execution. You want to set here any logic that is executed one time, when the stage starts. 
+* __CoUpdate:__ This is the main [coroutine](https://docs.unity3d.com/Manual/Coroutines.html) that you want to override and here is where you usually want to set the logic of this specific stage. When _CoUpdate_ ends, the next function _Finish_ is automatically called. As _QuickStageBase_ inherits from _MonoBehaviour_, you can also control the logic of the stage in the _Update_, _LateUpdate_, _FixedUpdate_…But in this case, you are responsible of calling the function _Finish_ when the logic of this stage is over, otherwise the control flow will remain on this stage. 
+* __Finish:__ This function is called when the stage finishes. This process is automatically done when CoUpdate ends, or called manually as explained previously. It basically ends the current stage and passes the flow control to the next stage in the hierarchy. 
