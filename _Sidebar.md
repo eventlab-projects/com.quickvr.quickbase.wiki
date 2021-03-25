@@ -11,6 +11,7 @@
     <li>[[QuickStageCalibration]]</li>
     <li>[[QuickStageFade]]</li>
     <li>[[QuickStageLoadSceneAdditive]]</li>
+    <li>[[QuickStageGroup]]</li>
     <li>[[QuickStageCondition]]</li>
     </ul>
   </li>
