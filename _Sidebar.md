@@ -1,8 +1,8 @@
 <ul>
   <li>Tutorials
     <ul>
-      <li>Hello World</li>
-      <li>Workflow</li>
+      <li>[[Hello World]]</li>
+      <li>[[Workflow]]</li>
     </ul>
   </li>
   <li>QuickStages
