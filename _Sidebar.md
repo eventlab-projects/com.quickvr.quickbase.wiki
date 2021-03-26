@@ -18,6 +18,6 @@
     <li>[[QuickStageLoop]]</li>
     </ul>
   </li>
-  <li>InputManager</li>
+  <li>[[InputManager]]</li>
 </ul>
 
