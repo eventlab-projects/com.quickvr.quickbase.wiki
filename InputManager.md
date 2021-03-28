@@ -29,6 +29,8 @@ There are some virtual axes and buttons already created by default:
 * __Exit__: Used to close the application. You can use _InputManager.DEFAULT_BUTTON_EXIT_ as a shortcut. 
 * __Calibrate__: Used to calibrate the participant on runtime. You can use _InputManager.DEFAULT_BUTTON_CALIBRATE_ as a shortcut. 
 
+To create your own virtual axes and buttons, simply add a new _GameObject_ to your scene and add the _InputManager_ component to it. Use the _Add New_ and _Remove Last_ buttons to add/remove your own axes/buttons. 
+
 The following implementations are already included with _QuickVR_:
 * [[BaseInputManager]]
 * [[InputManagerKeyboard]]
