@@ -33,13 +33,9 @@ To create your own virtual axes and buttons, simply add a new _GameObject_ to yo
 
 [[img/02_InputManager/00a.png]]
 
-The following implementations are already included with _QuickVR_:
+Then you just need to map each virtual axis/button that you consider, to the specific axis/button of a concrete _InputManager_ implementation. The following implementations are already included with _QuickVR_:
 * [[BaseInputManager]]
 * [[InputManagerKeyboard]]
 * [[InputManagerMouse]]
 * [[InputManagerGamepad]]
 * [[InputManagerVR]]
-
-
-
-
