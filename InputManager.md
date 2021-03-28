@@ -31,6 +31,8 @@ There are some virtual axes and buttons already created by default:
 
 To create your own virtual axes and buttons, simply add a new _GameObject_ to your scene and add the _InputManager_ component to it. Use the _Add New_ and _Remove Last_ buttons to add/remove your own axes/buttons. 
 
+[[img/02_InputManager/00a.png]]
+
 The following implementations are already included with _QuickVR_:
 * [[BaseInputManager]]
 * [[InputManagerKeyboard]]
