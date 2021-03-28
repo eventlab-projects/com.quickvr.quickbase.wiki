@@ -1,0 +1,1 @@
+In this tutorial we will learn how to use the [[InputManager]] class provided by _QuickVR_. 
