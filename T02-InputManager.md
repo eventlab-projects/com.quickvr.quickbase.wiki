@@ -10,7 +10,7 @@ Now create a new _C# script_ and implement a very simple _CharacterController_ l
 
 [[img/02_InputManager/01a.png]]
 
-Add this script to your character. Now if you press _Play_ you'll see that you are able to move the character using any defined input: Keyboard, Mouse, Gamepad or VR Controllers. But the key aspect here is that in the code we have accessed those values using a single call to _InputManager.GetAxis(...)_, we don't need to call each specific implementation to account for different input types. 
+Add this script to your character. Now if you press _Play_ you'll see that you are able to move the character using any defined input: Keyboard, Mouse, Gamepad or VR Controllers. But the key aspect here is that in the code we have done is accessing to those values using a single call to _InputManager.GetAxis(...)_, we don't need to call each specific implementation to account for different input types. 
 
 [[img/02_InputManager/01b.png]]
 
