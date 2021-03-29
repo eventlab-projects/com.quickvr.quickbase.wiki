@@ -14,4 +14,14 @@ We are going to need a reference to the [_Animator_](https://docs.unity3d.com/Sc
 
 [[img/02_InputManager/03.png]]
 
+Next we need to provide a list with the names of the concrete axes of this implementation. The easiest way to do so is to create an _enum_ with the names of the axes and then override the _GetAxisCodes_ function like this:
+
+[[img/02_InputManager/04.png]]
+
+The generic function _GetCodes_ creates for you an array of strings that contains the names of the elements of the given _enum_ type. Now let's provide a real implementation for _ImpGetAxis_. 
+
+[[img/02_InputManager/05.png]]
+
+I won't enter in the details of the implementation here because is quite straight forward. In general lines, if the input axis is _LeanForward_, we are computing the forward lean angle of the body with respect to the up vector, and if the input axis is _LeanSide_, we are computing the side lean angle. The basic idea here is that you must provide a specific implementation for each of the possible axes that you have defined. 
+
 
