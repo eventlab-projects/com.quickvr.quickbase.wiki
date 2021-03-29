@@ -8,7 +8,7 @@ If you expand this _GameObject_ you'll see the default implementations that are 
 
 # Creating a new InputManager implementation
 
-Now we are going to create a new _InputManager_ implementation. Imagine that you want to move throught the scene using your body, so if you lean forward/backwards you move forward/backwards and if you lean right/left you rotate right/left. Start by creating a new _C# script_, name it _InputManagerBodyPose_ and make it inherit from _InputManagerBase_. You must provide an implementation for _ImpGetAxis_ and _ImpGetButton_ methods. So to start, simply provide a dummy implementation:
+Imagine that you want to move throught the scene using your body, so if you lean forward/backwards you move forward/backwards and if you lean right/left you rotate right/left. Start by creating a new _C# script_, name it _InputManagerBodyPose_ and make it inherit from _InputManagerBase_. You must provide an implementation for _ImpGetAxis_ and _ImpGetButton_ methods. So to start, simply provide a dummy implementation:
 
 [[img/02_InputManager/02.png]]
 
