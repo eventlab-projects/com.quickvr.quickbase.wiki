@@ -14,6 +14,10 @@ Add this script to your character. Now if you press _Play_ you'll see that you a
 
 [[img/02_InputManager/01b.png]]
 
+Notice also that we are trying to retrieve the value of a button called _ToggleMove_ to enable/disable the movement on runtime. So in order to make it work, we need to create a new virtual button with that name. Select the _GameObject_ containing the _InputManager_ component and add a new button by clicking on _Add New_ in the _Virtual Buttons_ section. Name it _ToggleMove_. 
+
+[[img/02_InputManager/01c.png]]
+
 # Creating a new InputManager implementation
 
 Imagine that you want to move throught the scene using your body, so if you lean forward/backwards you move forward/backwards and if you lean right/left you rotate right/left. Start by creating a new _C# script_, name it _InputManagerBodyPose_ and make it inherit from _InputManagerBase_. You must provide an implementation for _ImpGetAxis_ and _ImpGetButton_ methods. So to start, simply provide a dummy implementation:
