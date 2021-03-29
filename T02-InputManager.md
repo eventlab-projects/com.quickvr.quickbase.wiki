@@ -40,4 +40,9 @@ The generic function _GetCodes_ creates for you an array of strings that contain
 
 I won't enter in the details of the implementation here because is quite straight forward. In general lines, if the input axis is _LeanForward_, we are computing the forward lean angle of the body with respect to the up vector, and if the input axis is _LeanSide_, we are computing the side lean angle. The basic idea here is that you must provide a specific implementation for each of the possible axes that you have defined. 
 
+Now back on the hierarchy of your scene, create a new _GameObject_ that will be a child of the _QuickVR.InputManager GameObject_. Attach the _InputManagerBodyPose_ component to it and define the mapping for the _Horizontal_ and _Vertical_ axes.
+
+[[img/02_InputManager/06.png]]
+
+Press _Play_ to effectively see that you can move by using your body. Here as we are in first person, it is useful to set a floor with some kind of chess board pattern to better realize that we are moving. 
 
