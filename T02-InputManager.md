@@ -48,5 +48,18 @@ Press _Play_ to effectively see that you can move by using your body. Here as we
 
 Now let's define a button for this implementation. Following the same procedure than before, create an _enum_ that will contain the list of the names of the buttons and then override the function _GetButtonCodes_ as follows:
 
+[[img/02_InputManager/07.png]]
+
+And provide a real implementation for _ImpGetButton_:
+
+[[img/02_InputManager/08.png]]
+
+Again I am not giving implementation details here as it is basic geometric computations and it is not the purpose of this tutorial, but the main idea is that we are checking if the arms are in _TPose_ by computing the angles with the up and forward vectors of our animator. 
+
+Back to the scene hierarchy, go to the _InputManagerBodyPose_ and map the virtual button _ToggleMove_ to _TPose_. Now if you press play, you can toggle the movement on and off by setting your upper body in _TPose_. You can tweak the attribute _tPoseThresholdAngle_ to adjust when you consider the arms are in _TPose_. 
+
+[[img/02_InputManager/09.png]]
+
+Congratulations! You've learned how to use the _InputManager_ and also you've seen how to provide a new implementation for your custom input types. As an exercise, you can try to add more axes and buttons to the _InputManagerBodyPose_. 
 
 
