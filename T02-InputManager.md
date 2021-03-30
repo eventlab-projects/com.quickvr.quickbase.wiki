@@ -22,7 +22,7 @@ Configure the mapping of this newly created button for each _InputManager_ imple
 
 # Creating a new InputManager implementation
 
-Imagine that you want to move throught the scene using your body, so if you lean forward/backwards you move forward/backwards and if you lean right/left you rotate right/left. Start by creating a new _C# script_, name it _InputManagerBodyPose_ and make it inherit from _InputManagerBase_. You must provide an implementation for _ImpGetAxis_ and _ImpGetButton_ methods. So to start, simply provide a dummy implementation:
+Imagine that you want to move throught the scene using your body, so if you lean forward/backwards you move forward/backwards and if you lean right/left you rotate right/left. Start by creating a new _C# script_, name it _InputManagerBodyPose_ and make it inherit from [[_InputManagerBase_]]. You must provide an implementation for _ImpGetAxis_ and _ImpGetButton_ methods. So to start, simply provide a dummy implementation:
 
 [[img/02_InputManager/02.png]]
 
@@ -45,4 +45,8 @@ Now back on the hierarchy of your scene, create a new _GameObject_ that will be 
 [[img/02_InputManager/06.png]]
 
 Press _Play_ to effectively see that you can move by using your body. Here as we are in first person, it is useful to set a floor with some kind of chess board pattern to better realize that we are moving. 
+
+Now let's define a button for this implementation. Following the same procedure than before, create an _enum_ that will contain the list of the names of the buttons and then override the function _GetButtonCodes_ as follows:
+
+
 
