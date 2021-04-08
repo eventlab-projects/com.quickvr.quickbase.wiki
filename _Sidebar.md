@@ -22,6 +22,10 @@
   <li>[[InputManager]]
     <ul>
     <li>[[BaseInputManager]]</li>
+    <li>[[InputManagerKeyboard]]</li>
+    <li>[[InputManagerMouse]]</li>
+    <li>[[InputManagerGamepad]]</li>
+    <li>[[InputManagerVR]]</li>
     </ul>
   </li>
 </ul>
