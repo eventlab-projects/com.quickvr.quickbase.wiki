@@ -4,7 +4,7 @@ The _BaseInputManager_ is the base class of any _InputManager_ implementation. I
 //Returns the normalized value in the range [-1..1] of the specific axis for this implementation.
 protected abstract float ImpGetAxis(string axis); 
 
-//Returns __true__ when the specific _button_ of this implementation is pressed; __false__ otherwise. 
+//Returns true when the specific button of this implementation is pressed; false otherwise. 
 protected abstract bool ImpGetButton(string button); 
 ```
 
