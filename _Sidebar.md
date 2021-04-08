@@ -28,5 +28,6 @@
     <li>[[InputManagerVR]]</li>
     </ul>
   </li>
+  <li>[[QuickPlayerPrefs]]</li>
 </ul>
 
