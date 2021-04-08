@@ -1,0 +1,1 @@
+InputManager implementation for xr devices nativelly supported by _Unity_.
