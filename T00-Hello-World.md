@@ -49,6 +49,12 @@ Drag and drop the prefab _pf_Mirror_ into the scene.
 
 [[img/00_HelloWorld/01_SceneSetup/03.png]]
 
+If you are working with _Unity 2019_ there is one step left. You have to add a new _GameObject_ in your scene and add the component _QuickVRManager_ to it. You'll see that many components are automatically added to this _GameObject_, but the important one is the first one, the _QuickVRManager_ component. You must change the _XR Mode_ field to _XR Plugin_. 
+
+[[img/00_HelloWorld/01_SceneSetup/04.png]]
+
+This will force _Unity 2019_ to run using the _XR Plugin_ setup. You can also configure your project to use _Legacy XR Settings_ but this is strongly inadvisable, as this legacy system has been discontinued and completelly removed from _Unity 2020_ onwards. 
+
 # Run the Scene
 
 If you have the Oculus Link enabled, you can now press play on the editor to start the scene. On the contrary, you have to build the apk and upload it into your Oculus Quest. To do so, first go to _File > Build Settings_ and add the current scene. 
