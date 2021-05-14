@@ -28,7 +28,7 @@ Put on the HMD and once the application starts, press the _Y_ button in order to
 
 # Blinking
 
-A part from eye direction, we can also track when the user is blinking and map it to our virtual avatar. In order to do so, it is __mandatory__ that our character has the blinking blendshapes defined for the left and the right eye individually. Supposing it is true, select the character in the hierarchy, and in the _QuickUnityVR_ component, go to the _Face Controls_. For the _Left Eye_, open the _Blinking_ section and use the _Add_ button to define all the _SkinnedMeshRenderers_ that are affected by the _blinking_ blendshape, and for each of them, you must define the _BlendShapde ID_ using the popup menu. 
+A part from eye direction, we can also track when the user is blinking and map it to our virtual avatar. In order to do so, it is __mandatory__ that our character has the blinking blendshapes defined for the left and the right eye individually. Supposing it is true, select the character in the hierarchy, and in the _QuickUnityVR_ component, go to the _Face Controls_. For the _Left Eye_, open the _Blinking_ section and use the _Add_ button to define all the _SkinnedMeshRenderers_ that are affected by the _blinking_ blendshape, and for each of them, you must define the _BlendShapde ID_ using the popup menu. Repeat this process for the _Right Eye_. 
 
 [[img/EyeTracking/07.png]]
 
