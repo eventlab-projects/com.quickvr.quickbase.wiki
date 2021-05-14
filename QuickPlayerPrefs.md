@@ -18,6 +18,8 @@ This automatically generates a _C# Script_ stored in the _Assets_ folder, with t
 
 # Enums
 
+If we want to create an _Enum_ setting, we must specify its type descriptor in the _Enum Type_ field. This depends on how the enum is defined. There are 3 possible cases:
 
+1. 
 
 
