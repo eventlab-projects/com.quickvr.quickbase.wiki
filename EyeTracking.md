@@ -23,3 +23,6 @@ Now go to _File > Build Settings_. Make sure that your _Pico Neo 2 Eye_ is conne
 [[img/EyeTracking/05.png]]
 
 Put on the HMD and once the application starts, press the _Y_ button in order to calibrate. You can check on the mirror that the eyes are moved in the direction you are looking at. 
+
+[[img/EyeTracking/06.png]]
+
