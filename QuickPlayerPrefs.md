@@ -20,6 +20,15 @@ This automatically generates a _C# Script_ stored in the _Assets_ folder, with t
 
 If we want to create an _Enum_ setting, we must specify its type descriptor in the _Enum Type_ field. This depends on how the enum is defined. There are 3 possible cases:
 
-1. 
+1. If the enum is defined on the root of a _C# Script_, outside any class or namespace, the type descriptor is simply its name. 
+```C#
+public enum AnEnum
+{
+    Value1, 
+    Value2, 
+    Value3,
+    Value4,
+}
+```
 
 
