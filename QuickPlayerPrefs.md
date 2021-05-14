@@ -6,6 +6,18 @@ To open the _PlayerPrefs_ window, go to the top menu and select _QuickVR > Playe
 
 [[img/QuickPlayerPrefs/00.png]]
 
-You can create any setting of type __string__, __int__, __float__, __bool__ and __Enum__. 
+You can create any setting of type __String__, __Int__, __Float__, __Bool__ and __Enum__. In order to do so, use the __New Setting__ section. Set an identificative name in the _Key_ field. This name must be unique for each setting. Then select its type using the popup menu of the _Type_ field. When you're done, click on _Create New Setting_ and you will see that a new setting with the specified name and type appears on the _Custom Settings_ section. 
+
+[[img/QuickPlayerPrefs/01.png]]
+
+Create as many settings as you wish. Those settings are internally stored into an asset file. If you close your project and you open it again, the settings that you have created should remain. But to easily access from code, you need to do an additional step. Set a name of your choice in the _Custom Settings Script_ field and click on _Create Custom Settings Script_. 
+
+[[img/QuickPlayerPrefs/02.png]]
+
+This automatically generates a _C# Script_ stored in the _Assets_ folder, with the name you indicated in _Custom Settings Script_. If you open that script, you will see that there is a getter and setter function for each of defined settings with its corresponding type. So now in any of your scripts you can access those settings by simply calling those accessors. 
+
+# Enums
+
+
 
 
