@@ -34,7 +34,7 @@ A part from eye direction, we can also track when the user is blinking and map i
 
 Build and run the application again, and now you should be able to syncrhonize the blinking of the virtual character with your own blinking. 
 
-
+[[img/EyeTracking/08.png]]
 
 
 
