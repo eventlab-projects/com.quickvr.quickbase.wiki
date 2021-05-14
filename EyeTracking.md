@@ -26,3 +26,6 @@ Put on the HMD and once the application starts, press the _Y_ button in order to
 
 [[img/EyeTracking/06.png]]
 
+# Blinking
+
+
