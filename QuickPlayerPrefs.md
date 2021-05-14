@@ -29,6 +29,8 @@ public enum AnEnum
     Value3,
     Value4,
 }
+
+//Enum Type: AnEnum
 ```
 
 
