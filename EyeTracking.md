@@ -12,3 +12,4 @@ Navigate to the local folder where you decompressed the package and open the _pa
 
 Now go to _Edit > Project Settings > XR Plug-in Management_ and in _Android Settings_ select _PicoXR_. Make sure that the _Initialize XR on Startup_ option is checked (it is by default). 
 
+[[img/EyeTracking/03.png]]
