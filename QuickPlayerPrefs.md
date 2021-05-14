@@ -6,6 +6,6 @@ To open the _PlayerPrefs_ window, go to the top menu and select _QuickVR > Playe
 
 [[img/QuickPlayerPrefs/00.png]]
 
-You can create any setting of type __string, int, float, bool and Enum__. 
+You can create any setting of type __string__, __int__, __float__, __bool__ and __Enum__. 
 
 
