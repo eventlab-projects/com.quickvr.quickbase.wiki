@@ -32,6 +32,20 @@ public enum AnEnum
 
 //Enum Type: AnEnum
 ```
-2. If the enum is defined __inside a namespace__, the type descriptor is _namespace.Enum Name_:
 
+2. If the enum is defined __inside a namespace__, the type descriptor is _namespace.Enum Name_:
+```C#
+namespace ANameSpace
+{
+    public enum AnEnum
+    {
+        Value5,
+        Value6,
+        Value7,
+        Value8,
+    }
+}
+
+//Enum Type: ANameSpace.AnEnum
+```
 
