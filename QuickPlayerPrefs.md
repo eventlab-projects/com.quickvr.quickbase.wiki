@@ -6,7 +6,7 @@ To open the _PlayerPrefs_ window, go to the top menu and select _QuickVR > Playe
 
 [[img/QuickPlayerPrefs/00.png]]
 
-You can create any setting of type __String__, __Int__, __Float__, __Bool__ and __Enum__. In order to do so, use the __New Setting__ section. Set an identificative name in the _Key_ field. This name must be unique for each setting. Then select its type using the popup menu of the _Type_ field. When you're done, click on _Create New Setting_ and you will see that a new setting with the specified name and type appears on the _Custom Settings_ section. 
+You can create any setting of type __String__, __Int__, __Float__, __Bool__ and __Enum__. In order to do so, use the __New Setting__ section. Set an identificative name in the _Key_ field. This name must be unique for each setting. Then select its type using the popup menu of the _Type_ field. For now, select any type but __Enum__, as this setting type requires some additional steps that will be explained later. When you're done, click on _Create New Setting_ and you will see that a new setting with the specified name and type appears on the _Custom Settings_ section. 
 
 [[img/QuickPlayerPrefs/01.png]]
 
