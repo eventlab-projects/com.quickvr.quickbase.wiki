@@ -1,4 +1,4 @@
-_QuickVR_ supports _Eye Tracking_ for the device _Pico Neo Eye 2_. To get this feature, first of all you need to download the corresponding SDK from [Pico's website](https://developer.pico-interactive.com/sdk/index?id=8). You must download the _Unity XR Platform SDK_, __not__ the _PicoVR Unity SDK_. 
+_QuickVR_ supports _Eye Tracking_ for the device _Pico Neo 2 Eye_. To get this feature, first of all you need to download the corresponding SDK from [Pico's website](https://developer.pico-interactive.com/sdk/index?id=8). You must download the _Unity XR Platform SDK_, __not__ the _PicoVR Unity SDK_. 
 
 [[img/EyeTracking/00.png]]
 
@@ -13,3 +13,13 @@ Navigate to the local folder where you decompressed the package and open the _pa
 Now go to _Edit > Project Settings > XR Plug-in Management_ and in _Android Settings_ select _PicoXR_. Make sure that the _Initialize XR on Startup_ option is checked (it is by default). 
 
 [[img/EyeTracking/03.png]]
+
+Create a new sample scene by adding a properly rigged Humanoid character and make sure that it has the bones defined for the eyes. Add the component _QuickUnityVR_ to this character. Also add a mirror in front of the character to properly see the eye tracking. 
+
+[[img/EyeTracking/04.png]]
+
+Now go to _File > Build Settings_. Make sure that your _Pico Neo 2 Eye_ is connected to the computer using a USB-C cable and that it appears on the _Run Device_ list. Now just click on _Build and Run_ and wait the process to finish. 
+
+[[img/EyeTracking/05.png]]
+
+Put on the HMD and once the application starts, press the _Y_ button in order to calibrate. You can check on the mirror that the eyes are moved in the direction you are looking at. 
