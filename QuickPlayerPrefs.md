@@ -49,7 +49,7 @@ namespace ANameSpace
 //Enum Type: ANameSpace.AnEnum
 ```
 
-3. If the enum is defined __inside a class_, the type descriptor is _Class Name+Enum Name_:
+3. If the enum is defined __inside a class__, the type descriptor is _Class Name+Enum Name_:
 ```C#
 public class AClass
 {
@@ -65,4 +65,22 @@ public class AClass
 //Enum Type: AClass+AnEnum
 ```
 
+4. Finally if the enum is defined __inside a class inside a namespace__, the type descriptor is _namespace.Class Name+Enum Name_:
+```C#
+namespace ANameSpace
+{
+    public class AClass
+    {
+        public enum AnEnum
+        {
+            Value13,
+            Value14,
+            Value15,
+            Value16,
+        }
+    }
+}
+
+//Enum Type: ANameSpace.AClass+AnEnum
+```
 
