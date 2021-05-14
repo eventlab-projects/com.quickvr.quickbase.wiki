@@ -14,7 +14,7 @@ Create as many settings as you wish. Those settings are internally stored into a
 
 [[img/QuickPlayerPrefs/02.png]]
 
-This automatically generates a _C# Script_ stored in the _Assets_ folder, with the name you indicated in _Custom Settings Script_. If you open that script, you will see that there is a getter and setter function for each of defined settings with its corresponding type. So now in any of your scripts you can access those settings by simply calling those accessors. 
+This automatically generates a _C# Script_ stored in the _Assets_ folder, with the name you indicated in _Custom Settings Script_. If you open that script, you will see that there is a getter and setter function for each of defined settings with its corresponding type. So now in any of your scripts you can access those settings by simply calling those accessors. If we create new settings, we will need to create again the _Custom Settings Script_ in order to generate the getters and setters for the new settings. 
 
 # Enums
 
@@ -84,3 +84,6 @@ namespace ANameSpace
 //Enum Type: ANameSpace.AClass+AnEnum
 ```
 
+The following example shows the result of creating a setting of _Enum_ type for each possible case. 
+
+[[img/QuickPlayerPrefs/03.png]]
