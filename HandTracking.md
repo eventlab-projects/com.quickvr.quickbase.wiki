@@ -1,1 +1,1 @@
-_QuickVR_ supports _Hand Tracking_ for the _Oculus Quest 1 & 2_. To get this feature, first you need to import the [QuickOVRHandTracking](https://github.com/eventlab-projects/com.quickvr.quickovrhandtracking) package into your _Unity_ project. 
+_QuickVR_ supports _Hand Tracking_ for the _Oculus Quest 1 & 2_. To get this feature, import the [QuickOVRHandTracking](https://github.com/eventlab-projects/com.quickvr.quickovrhandtracking) package into your _Unity_ project and follow the instructions there. 
