@@ -1,10 +1,9 @@
 InputManager implementation for XR devices nativelly supported by _Unity_.
 
 
-| Primer encabezado | Segundo encabezado |
-| ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| Axis | Oculus Touch | Pico Neo 2 | VIVE |
+| ------------- | ------------- | ----------------- | --------------- |
+
 
 
 
