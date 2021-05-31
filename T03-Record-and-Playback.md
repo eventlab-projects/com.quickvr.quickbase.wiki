@@ -59,27 +59,27 @@ public class TestAnimationPlayer : MonoBehaviour
 {
 
     //The QuickAnimationPlayer component of the Avatar we want to record/playback. 
-    public QuickAnimationPlayer _aPlayerAvatar = null;
+    public QuickAnimationPlayer _animationPlayerAvatar = null;
 
     protected virtual void Update()
     {
         if (InputManager.GetButtonDown("Record"))
         {
-            if (_aPlayerAvatar.IsRecording())
+            if (_animationPlayerAvatar.IsRecording())
             {
                 //If we are already recording, stop the current recording. 
-                _aPlayerAvatar.StopRecording();
+                _animationPlayerAvatar.StopRecording();
             }
             else
             {
                 //Otherwise, start recording. 
-                _aPlayerAvatar.Record();
+                _animationPlayerAvatar.Record();
             }
         }
-        if (InputManager.GetButtonDown("Playback") && !_aPlayerAvatar.IsPlaying())
+        if (InputManager.GetButtonDown("Playback") && !_animationPlayerAvatar.IsPlaying())
         {
             //Playback the previously recorded animation. 
-            _aPlayerAvatar.Playback();
+            _animationPlayerAvatar.Playback();
         }
     }
 
