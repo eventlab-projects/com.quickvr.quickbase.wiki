@@ -2,6 +2,12 @@ Add a Humanoid avatar into the scene and name it _AvatarSource_. Add the _QuickU
 
 [[img/03_RecordAndPlayback/00.png]]
 
+Add another Humanoid avatar into the scene and name it _AvatarTarget_. Set it in a visible position from _AvatarSource_. Add the component _QuickAnimationPlayer_ on it. 
+
+[[img/03_RecordAndPlayback/01.png]]
+
+Create a new _C# Script_ named _TestCopyPose_ as follows:
+
 ```C#
 using UnityEngine;
 
