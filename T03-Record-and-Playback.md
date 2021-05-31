@@ -44,5 +44,6 @@ Add the newly created script as a component of _AvatarTarget_. This will automat
 
 [[img/03_RecordAndPlayback/02.png]]
 
-Add a new _GameObject_ into the scene and add the _InputManager_ script on it. Create two new buttons named _Record_ and _Playback_ and define the corresponding mapping as you wish. 
+Add a new _GameObject_ into the scene and add the _InputManager_ script on it. Create two new buttons named _Record_ and _Playback_ and define the corresponding mapping as you wish. Check the tutorial [T02 InputManager]([[T02 InputManager]]) for further information on this. 
 
+[[img/03_RecordAndPlayback/03.png]]
