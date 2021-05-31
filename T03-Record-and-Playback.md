@@ -47,3 +47,41 @@ Add the newly created script as a component of _AvatarTarget_. This will automat
 Add a new _GameObject_ into the scene and add the _InputManager_ script on it. Create two new buttons named _Record_ and _Playback_ and define the corresponding mapping as you wish. Check the tutorial [[T02 InputManager]] for further information on this. 
 
 [[img/03_RecordAndPlayback/03.png]]
+
+Create a new _C# Script_ with the following content:
+
+```C#
+using UnityEngine;
+
+using QuickVR;
+
+public class TestAnimationPlayer : MonoBehaviour
+{
+
+    //The QuickAnimationPlayer component of the Avatar we want to record/playback. 
+    public QuickAnimationPlayer _aPlayerAvatar = null;
+
+    protected virtual void Update()
+    {
+        if (InputManager.GetButtonDown("Record"))
+        {
+            if (_aPlayerAvatar.IsRecording())
+            {
+                //If we are already recording, stop the current recording. 
+                _aPlayerAvatar.StopRecording();
+            }
+            else
+            {
+                //Otherwise, start recording. 
+                _aPlayerAvatar.Record();
+            }
+        }
+        if (InputManager.GetButtonDown("Playback") && !_aPlayerAvatar.IsPlaying())
+        {
+            //Playback the previously recorded animation. 
+            _aPlayerAvatar.Playback();
+        }
+    }
+
+}
+```
