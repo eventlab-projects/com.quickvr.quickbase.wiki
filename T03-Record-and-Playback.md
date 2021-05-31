@@ -85,3 +85,13 @@ public class TestAnimationPlayer : MonoBehaviour
 
 }
 ```
+
+Add this script as a component of a new _GameObject_ in your scene and drag and drop the _AvatarTarget_ into the _Animation Player Avatar_ attribute to get the reference of the _QuickAnimationPlayer_ component of that avatar. Now everything is ready, so you can test the record and playback system as follows:
+
+1. Press Play
+2. Calibrate
+3. Press any of the button mapped to the _Record_ virtual button to start recording. 
+4. Do some movements. 
+5. Press again the _Record_ virtual button to stop recording. 
+6. Press the _Playback_ virtual button to playback the previously recorded animation. 
+7. Repeat as many times as you wish. 
