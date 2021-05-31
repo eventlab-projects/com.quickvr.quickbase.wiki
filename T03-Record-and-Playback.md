@@ -40,4 +40,6 @@ public class TestCopyPose : MonoBehaviour
 }
 ```
 
-Add the newly created script as a component of _AvatarTarget_. This will automatically add the _QuickCopyPoseBase_ on it and will configure this component in order to copy the pose from the avatar that currently has the tracking. If you press play now, you'll see that you are embodied in _AvatarSource_ and _AvatarTarget_ is copying your movements. 
+Add the newly created script as a component of _AvatarTarget_. This will automatically add the _QuickCopyPoseBase_ on it and will configure this component in order to copy the pose from the avatar that currently has the tracking. If you press play now, you'll see that you are embodied in _AvatarSource_ and _AvatarTarget_ is copying your movements. Remember to recalibrate (by default pressing the _Y_ button on your controller) in order to start with the right orientation. 
+
+[[img/03_RecordAndPlayback/02.png]]
