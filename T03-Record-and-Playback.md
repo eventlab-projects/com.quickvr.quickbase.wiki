@@ -1,5 +1,7 @@
 Add a Humanoid avatar into the scene and name it _AvatarSource_. Add the _QuickUnityVR_ component on it. 
 
+[[img/03_RecordAndPlayback/00.png]]
+
 ```C#
 using UnityEngine;
 
