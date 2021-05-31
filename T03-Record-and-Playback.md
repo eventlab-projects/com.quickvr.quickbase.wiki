@@ -86,7 +86,11 @@ public class TestAnimationPlayer : MonoBehaviour
 }
 ```
 
-Add this script as a component of a new _GameObject_ in your scene and drag and drop the _AvatarTarget_ into the _Animation Player Avatar_ attribute to get the reference of the _QuickAnimationPlayer_ component of that avatar. Now everything is ready, so you can test the record and playback system as follows:
+Add this script as a component of a new _GameObject_ in your scene and drag and drop the _AvatarTarget_ into the _Animation Player Avatar_ attribute to get the reference of the _QuickAnimationPlayer_ component of that avatar. 
+
+[[img/03_RecordAndPlayback/04.png]]
+
+Now everything is ready, so you can test the record and playback system as follows:
 
 1. Press Play
 2. Calibrate
