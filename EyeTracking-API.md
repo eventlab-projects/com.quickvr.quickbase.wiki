@@ -7,8 +7,8 @@ public static Vector3 GetDirectionEyeLeft();
 public static Vector3 GetDirectionEyeRight();
 ```
 ```C#
-//Returns the direction of the Combined Eye in World Space, i.e., 
-//the midpoint inbetween Left and Right Eyes. 
+//Returns the direction of the Combined Eye in World Space, 
+//i.e., the midpoint inbetween Left and Right Eyes. 
 public static Vector3 GetDirectionEyeCombined();
 ```
 ```C#
