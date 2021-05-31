@@ -1,4 +1,4 @@
-Add a Humanoid avatar into the scene and name it  add the _QuickUnityVR_ component on it. 
+Add a Humanoid avatar into the scene and name it _AvatarSource_. Add the _QuickUnityVR_ component on it. 
 
 ```C#
 using UnityEngine;
