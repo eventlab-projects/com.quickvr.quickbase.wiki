@@ -4,6 +4,7 @@
       <li>[[Oculus Quest]]</li>
       <li>[[Pico Neo 2 (Eye)]]</li>
     </ul>
+  </li>
   <li>[[Tutorials]]
     <ul>
       <li>[[T00 Hello World]]</li>
