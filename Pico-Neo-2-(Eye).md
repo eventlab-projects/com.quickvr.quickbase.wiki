@@ -25,3 +25,5 @@ Now go to _Edit > Project Settings > XR Plug-in Management_ and in _Android Sett
 Now go to _Edit > Project Settings > Player_ and set _Minimum API level_ to 26. 
 
 [[img/00_HelloWorld/00_ProjectSetup/05.png]]
+
+__IMPORTANT__ your scene must contain a _GameObject_ with the component _PXR_Manager_ on it. Otherwise you may experience that the frame rate is locked at 30FPS. 
