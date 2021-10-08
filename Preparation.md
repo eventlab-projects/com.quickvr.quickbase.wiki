@@ -1,0 +1,1 @@
+On this page you will find information about how to prepare your project to deploy your application to a specific VR device. 
