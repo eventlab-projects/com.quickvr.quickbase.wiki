@@ -37,9 +37,10 @@
   </li>
   <li>[[QuickPlayerPrefs]]</li>
   <li>[[HandTracking]]</li>
-  <li>[[EyeTracking]]</li>
-      <ul>
-      <li>[[EyeTracking API]]</li>
-      </ul>
+  <li>[[EyeTracking]]
+    <ul>
+    <li>[[EyeTracking API]]</li>
+    </ul>
+  </li>
 </ul>
 
