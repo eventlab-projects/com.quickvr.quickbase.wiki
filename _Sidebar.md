@@ -3,6 +3,7 @@
     <ul>
       <li>[[Oculus Quest]]</li>
       <li>[[Pico Neo 2 (Eye)]]</li>
+      <li>[[Open XR]]</li>
     </ul>
   </li>
   <li>[[Tutorials]]
