@@ -4,10 +4,15 @@ Go to _Edit > Project Settings > XR Plugin Management_. Select _Open XR_ to inst
 
 [[img/Preparation/OpenXR/00.png]]
 
-Do the same on the _Desktop_ tab if you pretend to use the _Oculus Link_ feature to test your projects in the _Editor_ before doing the build. 
+If a warning icon appears next to the package name, click on it and then select _Fix All_. 
 
-[[img/Preparation/OculusQuest/02.png]]
+[[img/Preparation/OpenXR/01.png]]
 
-Now go to _Edit > Project Settings > Player_ and set _Minimum API level_ to 23. 
+If the following warning still remains
 
-[[img/Preparation/OculusQuest/03.png]]
+[[img/Preparation/OpenXR/02.png]]
+
+It means that you have to define at least one target controller type. Click on _Edit_ (or go to _Edit > Project Settings > XR Plugin Management > Open XR) and in the _Interaction Profiles_ list add the controller profiles your application is compatible with. 
+
+[[img/Preparation/OpenXR/03.png]]
+
