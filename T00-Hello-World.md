@@ -26,7 +26,7 @@ This will force _Unity 2019_ to run using the _XR Plugin_ setup. You can also co
 
 # Run the Scene
 
-If you have the Oculus Link enabled, you can now press play on the editor to start the scene. On the contrary, you have to build the apk and upload it into your Oculus Quest. To do so, first go to _File > Build Settings_ and add the current scene. 
+If your device supports XR mode from the editor (e.g., _Oculus Link_, _HTC VIVE_...), you can now press play on the editor to start the scene. On the contrary, you have to build the application and upload it to your specific VR device. To do so, first go to _File > Build Settings_ and add the current scene. 
 
 [[img/00_HelloWorld/02_RunTheScene/00.png]]
 
