@@ -6,9 +6,7 @@ Create a new scene with an avatar ready for embodiment as explained in [[the fir
 
 [[img/01_Workflow/00.png]]
 
-From section [[QuickBaseGameManager]] we know that the logic of an application is subdivided into 3 main blocks: _StagesPre_, _StagesMain_ and _StagesPost_. A _Stage_ (named _QuickStage_ following the QuickVR naming convention) can be seen as each one of the steps into we can subdivide the logic of our application. The number and type of stages on each block will depend exclusively on the application and how the programmer decides to subdivide its logic workflow. 
- 
-But let’s see a practical example to try to clarify those concepts. If you expand the _GameManager_ object you will see that the following structure has been automatically created:
+If you expand the _GameManager_ object you will see that the following structure has been automatically created:
 
 [[img/01_Workflow/00a.png]]
 
