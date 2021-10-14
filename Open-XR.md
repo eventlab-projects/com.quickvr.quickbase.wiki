@@ -12,7 +12,7 @@ If the following warning still remains
 
 [[img/Preparation/OpenXR/02.png]]
 
-It means that you have to define at least one target controller type. Click on _Edit_ (or go to _Edit > Project Settings > XR Plugin Management > Open XR) and in the _Interaction Profiles_ list add the controller profiles your application is compatible with. 
+It means that you have to define at least one target controller type. Click on _Edit_ (or go to _Edit > Project Settings > XR Plugin Management > Open XR_) and in the _Interaction Profiles_ list add the controller profiles your application is compatible with. 
 
 [[img/Preparation/OpenXR/03.png]]
 
