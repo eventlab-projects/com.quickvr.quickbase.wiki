@@ -48,7 +48,7 @@ Press play and you will see that the logic is executed correctly and a cube is s
 
 # Creating a Loop using QuickStages
 
-Now suppose that you want to repeat this stage 5 times. Of course you could do a _for loop_ in order to spawn 5 cubes, but let’s do it using stages, just to show the power of what can you do with this. 
+Now suppose that you want to repeat this stage 5 times. Of course you could introduce a _for loop_ on the function that we have just wrote in order to spawn 5 cubes. This is just an example to show what you can do with the stages system, and in a real project maybe we want to loop a whole set of complex stages. 
 
 First of all, create two new public variables, one called _`_spawnCenter`_ which will be a _Transform_, and another one called _`_spawnRadius`_ of _float_ type. 
 
