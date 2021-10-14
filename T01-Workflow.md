@@ -1,4 +1,4 @@
-In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the logic workflow of a VR application. See the sections [[QuickBaseGameManager]] and [[QuickStages]] for further details. 
+In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the [logic workflow|Workflow] of a VR application. 
 
 # Scene Setup
 
