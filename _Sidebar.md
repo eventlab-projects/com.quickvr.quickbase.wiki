@@ -23,7 +23,7 @@
           <li>[[QuickStageHMDAdjustment]]</li>
           <li>[[QuickStageCalibration]]</li>
           <li>[[QuickStageFade]]</li>
-          <li>[QuickStageLoadScene...](QuickStageLoadSceneAdditive)</li>
+          <li>[[QuickStageLoadScene...|QuickStageLoadSceneAdditive]]</li>
           <li>[[QuickStageGroup]]</li>
           <li>[[QuickStageCondition]]</li>
           <li>[[QuickStageLoop]]</li>
