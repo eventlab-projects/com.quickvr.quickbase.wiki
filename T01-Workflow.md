@@ -26,12 +26,6 @@ Finally, the stages on _`__StagesPost__`_ are executed when the game is going to
 
 * __FadeOut:__ The scene is gradually faded-out. 
 
-The _QuickBaseGameManager_ and _QuickStages_ approach offers us a highly customizable workflow: 
-* We can enable or disable stages by simply enabling or disabling the GameObject containing this stage. 
-* We can change the order of execution of a stage by simply moving the GameObject on the Hierarchy at the corresponding desired position. 
-* There are many stages already defined, like the ones used for the calibration, producing a fade of the screen, saving data, but also other types of stages that allows us to emulate an if or a loop. 
-* We can easily create our own _QuickStages_ by inheriting from an already defined _QuickStage_ if we want to customize its behavior, or from _QuickStageBase_. In fact, all the stages inherit at some point from _QuickStageBase_. 
-
 There are 3 main functions that we have to take into consideration when creating a new _QuickStage_:
 
 * __Init:__ This function is called when the stage starts its execution. You want to set here any logic that is executed one time, when the stage starts. 
