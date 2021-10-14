@@ -26,15 +26,10 @@ This will force _Unity 2019_ to run using the _XR Plugin_ setup. You can also co
 
 # Run the Scene
 
-If your device supports XR mode from the editor (e.g., _Oculus Link_, _HTC VIVE_...), you can now press play on the editor to start the scene. On the contrary, you have to build the application and upload it to your specific VR device. To do so, first go to _File > Build Settings_ and add the current scene. 
-
-[[img/00_HelloWorld/02_RunTheScene/00.png]]
-
-Make sure that your Oculus Quest is connected and detected by Unity. Check if you can see it in Run Device. The specific model and serial number depends on your own device. 
+If your device supports XR mode from the editor (e.g., _Oculus Link_, _HTC VIVE_...), you can now press play on the editor to start the scene. On the contrary, you have to build the application and upload it to your specific VR device. To do so, first go to _File > Build Settings_ and add the current scene by clicking on _Add Open Scenes_. Then click on _Build and Run_. The build process will start and, if the build process succeeds, the application will be executed automatically. 
 
 [[img/00_HelloWorld/02_RunTheScene/01.png]]
 
-Select _Build and Run_. If your Oculus Quest does not appears on the Run Device list, make sure that the device is on and properly connected into your computer, either directly to the graphics card on the USB-C port (if any) or using a USB-C to USB-3 cable and connected to a USB-3 port on your computer. 
-Once the application has started, press the _Y_ button on your left controller to calibrate. 
+Once the application has started, press the calibration button (by default it is the _Y_ button on your left controller) to calibrate and see the the scene from the point of view of your avatar. 
 
 You’re done!
