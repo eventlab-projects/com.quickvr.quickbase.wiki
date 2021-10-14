@@ -1,3 +1,5 @@
+# QuickBaseGameManager
+
 The QuickVR library offers a tool to easily create and manipulate the workflow of our application. The _QuickBaseGameManager_ is basically the main of our application, the entry point. It subdivides the logic of the application into 3 main blocks:
 
 The _StagesPre_ contains the logic that has to be executed when the application starts, and before the main logic of the application. Here we typically want to calibrate the existing VR devices or make sure that the HMD is correctly adjusted so the user will see the scene clearly.
