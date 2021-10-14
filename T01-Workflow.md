@@ -24,12 +24,6 @@ Finally, the stages on _`__StagesPost__`_ are executed when the game is going to
 
 * __FadeOut:__ The scene is gradually faded-out. 
 
-There are 3 main functions that we have to take into consideration when creating a new _QuickStage_:
-
-* __Init:__ This function is called when the stage starts its execution. You want to set here any logic that is executed one time, when the stage starts. 
-* __CoUpdate:__ This is the main [coroutine](https://docs.unity3d.com/Manual/Coroutines.html) that you want to override and here is where you usually want to set the logic of this specific stage. When _CoUpdate_ ends, the next function _Finish_ is automatically called. As _QuickStageBase_ inherits from _MonoBehaviour_, you can also control the logic of the stage in the _Update_, _LateUpdate_, _FixedUpdate_…But in this case, you are responsible of calling the function _Finish_ when the logic of this stage is over, otherwise the control flow will remain on this stage. 
-* __Finish:__ This function is called when the stage finishes. This process is automatically done when CoUpdate ends, or called manually as explained previously. It basically ends the current stage and passes the flow control to the next stage in the hierarchy. 
-
 # Creating a new QuickStage
 
 Let’s see a step by step example by adding something to do on _`__StagesMain__`_. Imagine that the logic of our application is as follows: _“Wait for 3 seconds and then spawn a cube”_. 
