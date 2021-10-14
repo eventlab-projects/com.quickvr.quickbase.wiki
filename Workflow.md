@@ -24,3 +24,11 @@ This is the list of _QuickStages_ already defined and ready to use with _QuickVR
 * [[QuickStageGroup]]
 * [[QuickStageCondition]]
 * [[QuickStageLoop]] 
+
+# Key points
+
+The _QuickBaseGameManager_ and _QuickStages_ approach offers us a highly customizable workflow: 
+* We can enable or disable stages by simply enabling or disabling the GameObject containing this stage. 
+* We can change the order of execution of a stage by simply moving the GameObject on the Hierarchy at the corresponding desired position. 
+* There are many stages already defined, like the ones used for the calibration, producing a fade of the screen, saving data, but also other types of stages that allows us to emulate an if or a loop. 
+* We can easily create our own _QuickStages_ by inheriting from an already defined _QuickStage_ if we want to customize its behavior, or from _QuickStageBase_. In fact, all the stages inherit at some point from _QuickStageBase_. 
