@@ -1,3 +1,5 @@
+In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the logic workflow of a VR application. See the sections [[QuickBaseGameManager]] and [[QuickStages]] for further details. 
+
 # QuickBaseGameManager
 
 The QuickVR library offers a tool to easily create and manipulate the workflow of our application. The _QuickBaseGameManager_ is basically the main of our application, the entry point. It subdivides the logic of the application into 3 main blocks:
