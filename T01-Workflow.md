@@ -2,23 +2,13 @@ In this tutorial we will take a first approach to the tool that _QuickVR_ offers
 
 # QuickBaseGameManager
 
-The QuickVR library offers a tool to easily create and manipulate the workflow of our application. The _QuickBaseGameManager_ is basically the main of our application, the entry point. It subdivides the logic of the application into 3 main blocks:
-
-The _StagesPre_ contains the logic that has to be executed when the application starts, and before the main logic of the application. Here we typically want to calibrate the existing VR devices or make sure that the HMD is correctly adjusted so the user will see the scene clearly.
-
-The _StagesMain_ contains the main logic of the scene, what the application has to do. 
-
-Finally, the _StagesPost_ contains the logic that we want to execute just before closing the application. For example, here we want to save some data to the disk or to the cloud that we have acquired during the execution of the application. 
-
-Also there is an event triggered before and after the execution of these 3 main blocks, so for example, if we want to do an action just after the _StagesPre_ are finished, but before the _StagesMain_, we can do it by registering to the corresponding event. 
-
-So let’s try it out. Create a new _GameObject_ on your scene and name it _GameManager_. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
+Create a new scene with an avatar ready for embodiment as explained in [[T0 Hello World]]. Then create a new _GameObject_ on your scene and name it _GameManager_. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
 
 [[img/01_Workflow/00.png]]
 
 # QuickStages
 
-We have seen previously that the logic of an application is subdivided into 3 main blocks: _StagesPre_, _StagesMain_ and _StagesPost_. But what is exactly a _Stage_? A _Stage_ (named _QuickStage_ following the QuickVR naming convention) can be seen as each one of the steps into we can subdivide the logic of our application. Each one of this step can be arbitrary complex and is the decision and responsibility of the programmer to subdivide the logic into the appropriate number of _QuickStages_.
+From section [[QuickBaseGameManager]] we know that the logic of an application is subdivided into 3 main blocks: _StagesPre_, _StagesMain_ and _StagesPost_. But what is exactly a _Stage_? A _Stage_ (named _QuickStage_ following the QuickVR naming convention) can be seen as each one of the steps into we can subdivide the logic of our application. Each one of this step can be arbitrary complex and is the decision and responsibility of the programmer to subdivide the logic into the appropriate number of _QuickStages_.
  
 So let’s see a practical example. If you expand the _GameManager_ object you will see that the following structure has been automatically created:
 
