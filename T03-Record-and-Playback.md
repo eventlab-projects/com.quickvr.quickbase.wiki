@@ -1,10 +1,10 @@
 Add a Humanoid avatar into the scene and name it _AvatarSource_. Add the _QuickUnityVR_ component on it. 
 
-[[img/tutorials/t03/00.png]]
+[[img/Tutorials/t03/00.png]]
 
 Add another Humanoid avatar into the scene and name it _AvatarTarget_. Set it in a visible position from _AvatarSource_. Add the component _QuickAnimationPlayer_ on it. 
 
-[[img/tutorials/t03/01.png]]
+[[img/Tutorials/t03/01.png]]
 
 Create a new _C# Script_ named _TestCopyPose_ as follows:
 
@@ -42,11 +42,11 @@ public class TestCopyPose : MonoBehaviour
 
 Add the newly created script as a component of _AvatarTarget_. This will automatically add the _QuickCopyPoseBase_ on it and will configure this component in order to copy the pose from the avatar that currently has the tracking. If you press play now, you'll see that you are embodied in _AvatarSource_ and _AvatarTarget_ is copying your movements. Remember to recalibrate (by default pressing the _Y_ button on your controller) in order to start with the right orientation. 
 
-[[img/tutorials/t03/02.png]]
+[[img/Tutorials/t03/02.png]]
 
 Add a new _GameObject_ into the scene and add the _InputManager_ script on it. Create two new buttons named _Record_ and _Playback_ and define the corresponding mapping as you wish. Check the tutorial [[T02 InputManager]] for further information on this. 
 
-[[img/tutorials/t03/03.png]]
+[[img/Tutorials/t03/03.png]]
 
 Create a new _C# Script_ with the following content:
 
@@ -88,7 +88,7 @@ public class TestAnimationPlayer : MonoBehaviour
 
 Add this script as a component of a new _GameObject_ in your scene and drag and drop the _AvatarTarget_ into the _Animation Player Avatar_ attribute to get the reference of the _QuickAnimationPlayer_ component of that avatar. 
 
-[[img/tutorials/t03/04.png]]
+[[img/Tutorials/t03/04.png]]
 
 Now everything is ready, so you can test the record and playback system as follows:
 
