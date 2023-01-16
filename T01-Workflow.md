@@ -4,11 +4,11 @@ In this tutorial we will take a first approach to the tool that _QuickVR_ offers
 
 Create a new scene with an avatar ready for embodiment as explained in [[the first tutorial|T00 Hello World]]. Then create a new _GameObject_ on your scene and name it _GameManager_. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
 
-[[img/01_Workflow/00.png]]
+[[img/tutorials/t01/00.png]]
 
 If you expand the _GameManager_ object you will see that the following structure has been automatically created:
 
-[[img/01_Workflow/00a.png]]
+[[img/tutorials/t01/00a.png]]
 
 The GameObject _`__StagesPre__`_ is composed by the following stages:
 
@@ -30,19 +30,19 @@ Let’s see a step by step example by adding something to do on _`__StagesMain__
 
 So first of all, replace the _DeleteMe GameObject_ in _`__StagesMain__`_ by a new _GameObject_ and name it _SpawnCube_.
 
-[[img/01_Workflow/01.png]]
+[[img/tutorials/t01/01.png]]
 
 Now add a new script component and name it _StageSpawnCube_. This will be a subclass of _QuickStageBase_.  
 
-[[img/01_Workflow/02.png]]
+[[img/tutorials/t01/02.png]]
 
 Set the attribute _MaxTimeOut_ of this stage to _-1_. This will produce this stage to never end until we press _Esc_. At this point, your hierarchy should look like this:
 
-[[img/01_Workflow/03.png]]
+[[img/tutorials/t01/03.png]]
 
 Now let’s implement the logic of this stage. We want to “wait for 3 seconds and then spawn a cube”. So override the coroutine _CoUpdate_ of _QuickStageBase_ as follows. 
 
-[[img/01_Workflow/04.png]]
+[[img/tutorials/t01/04.png]]
 
 Press play and you will see that the logic is executed correctly and a cube is spawned, after waiting for 3 seconds. 
 
@@ -52,27 +52,27 @@ Now suppose that you want to repeat this stage 5 times. Of course you could intr
 
 First of all, create two new public variables, one called _`_spawnCenter`_ which will be a _Transform_, and another one called _`_spawnRadius`_ of _float_ type. 
 
-[[img/01_Workflow/04a.png]]
+[[img/tutorials/t01/04a.png]]
 
 Back on the scene hierarchy, create a new child _GameObject_ of _SpawnCube_. Name it _SpawnCenter_ and drag it to the new _Spawn Center_ field that has appeared in the component _StageSpawnCube_. 
 
-[[img/01_Workflow/05.png]]
+[[img/tutorials/t01/05.png]]
 
 Move the SpawnCenter object to (0, 1.5, 1). 
 
-[[img/01_Workflow/06.png]]
+[[img/tutorials/t01/06.png]]
 
 Now modify the script, so the cube spawned appears in a random position inside a sphere with center at _`_spawnCenter`_ and radius _`_spawnRadius`_. 
 
-[[img/01_Workflow/07.png]]
+[[img/tutorials/t01/07.png]]
 
 Now on the scene hierarchy, create a new child object of _`__StagesMain__`_. Name it _Loop_ and add the component _QuickStageLoop_ on it. Set the _Num Iterations_ field to 5 and the _Max Time Out_ field to -1. Finally, move the object _SpawnCube_ to be child of _Loop_. 
 
-[[img/01_Workflow/08.png]]
+[[img/tutorials/t01/08.png]]
 
 Before pressing play, go to the _SpawnCube_ stage and set the _Max Time Out_ field back to 0, or it will never end and the loop will get stuck on this stage. 
 
-[[img/01_Workflow/08a.png]]
+[[img/tutorials/t01/08a.png]]
 
 Now press play and you will see that the logic of SpawnCube is repeated 5 times. 
 
@@ -80,13 +80,13 @@ Now press play and you will see that the logic of SpawnCube is repeated 5 times.
 
 _QuickStages_ can be also used to create an _if else_ block. We will extend the example by adding a stage that will control if we spawn cubes or spheres depending on an attribute of that class. Create a new _C# Script_ and name it _StageCheckIsCube_. Open this new script and make it a subclass of _QuickStageCondition_. In this case, it is mandatory to offer an implementation of the abstract member _Condition_. So do it as follows:
 
-[[img/01_Workflow/11.png]]
+[[img/tutorials/t01/11.png]]
 
 On the scene hierarchy, create a new child of _Loop_ and Name it _CheckIsCube_. Add the previously created component _StageCheckIsCube_. You will see that two childs are automatically created, named _`__IF__`_ and _`__ELSE__`_. As you may guess, on the _`__IF__`_ branch we will set all the stages to be executed if the condition defined at _StageCheckIsCube_ is true. On the contrary, the stages on the _`__ELSE__`_ branch will be executed. 
 
 So move the object _SpawnCube_ into the _`__IF__`_ branch. Now we will create a new stage to have something to do in the _`__ELSE__`_ case. Following the same process that has been described before, create a new _QuickStage_ that spawns a sphere instead of a cube. Add this component in a new child of the _`__ELSE__`_ object and name it _SpawnSphere_. The final hierarchy structure should look like this:
 
-[[img/01_Workflow/12.png]]
+[[img/tutorials/t01/12.png]]
 
 Now press play. You'll see that nothing has changed. This is because the attribute _Spawn Cubes_ of _CheckIsCube_ is initialized to true by default, and the _`__IF__`_ branch is executed. Change the value of _Spawn Cubes_ on the inspector and press play again to test the other branch. 
 
