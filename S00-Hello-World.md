@@ -10,11 +10,11 @@ In order to use this script on your own avatar, you only need to ensure that the
 
 [[img/Tutorials/t00/01_SceneSetup/01.png]]
 
-Drag and drop the prefab __pf_Mirror__ into the scene. 
+The scene contains another important __GameObject__ called __pf_Mirror__. This is a prefab that basically contains an script for producing planar reflections which works on any VR device. It is very useful on applications requiring embodiment, as it is demonstrated that seeing your virtual body moving syncrhonously with your movements greatly improves the __Body Ownership Illusion__ (BOI)__. 
 
 [[img/Tutorials/t00/01_SceneSetup/03.png]]
 
-If you are working with __Unity 2019__ there is one step left. You have to add a new __GameObject__ in your scene and add the component __QuickVRManager__ to it. You'll see that many components are automatically added to this __GameObject__, but the important one is the first one, the __QuickVRManager__ component. You must change the __XR Mode__ field to __XR Plugin__. 
+If you are using __Unity 2020__ or later, you are ready to [Run the Scene](#Run the Scene). For __Unity 2019__, you will need an extra step. You have to add a new __GameObject__ in your scene and add the component __QuickVRManager__ to it. You'll see that many components are automatically added to this __GameObject__, but the important one is the first one, the __QuickVRManager__ component. You must change the __XR Mode__ field to __XR Plugin__. 
 
 [[img/Tutorials/t00/01_SceneSetup/04.png]]
 
