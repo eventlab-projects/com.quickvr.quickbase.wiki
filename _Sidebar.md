@@ -6,12 +6,12 @@
       <li>[[Open XR]]</li>
     </ul>
   </li>
-  <li>[[Tutorials]]
+  <li>[[Samples]]
     <ul>
-      <li>[[T00 Hello World]]</li>
-      <li>[[T01 Workflow]]</li>
-      <li>[[T02 InputManager]]</li>
-      <li>[[T03 Record and Playback]]</li>
+      <li>[[S00 Hello World]]</li>
+      <li>[[S01 Workflow]]</li>
+      <li>[[S02 InputManager]]</li>
+      <li>[[S03 Record and Playback]]</li>
     </ul>
   </li>
   <li>[[Workflow]]
