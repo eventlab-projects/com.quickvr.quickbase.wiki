@@ -2,7 +2,7 @@ This tutorial presents a very simple application to test that the project has be
 
 # Scene Setup
 
-Create a new empty scene. Drag & drop one of the default characters provided with the library. You can find them at _Packages > QuickVR.QuickBase > Runtime > Avatars > 3DCharacterDummy > Models_. Choose either the _FemaleDummy_ or the _MaleDummy_. They are humanoid characters properly configured to work with QuickVR. 
+Create a new empty scene. Drag & drop one of the default characters provided with the library. You can find them at _Packages > QuickVR.QuickBase > Runtime > Media > Avatars > 3DCharacterDummy > Models_. Choose either the _FemaleDummy_ or the _MaleDummy_. They are humanoid characters properly configured to work with QuickVR. 
 
 [[img/Tutorials/t00/01_SceneSetup/00.png]]
 
