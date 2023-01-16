@@ -1,4 +1,4 @@
-In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the [[logic workflow|Workflow]] of a VR application. 
+In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the [[logic workflow|Workflow]] of a VR application. You can find the working example at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__.
 
 # Scene Setup
 
