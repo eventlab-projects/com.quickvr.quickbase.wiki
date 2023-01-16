@@ -14,7 +14,7 @@ The scene contains another important __GameObject__ called __pf_Mirror__. This i
 
 [[img/Tutorials/t00/01_SceneSetup/03.png]]
 
-If you are using __Unity 2020__ or later, you are ready to [Run the Scene](#Run the Scene). For __Unity 2019__, you will need an extra step. You have to add a new __GameObject__ in your scene and add the component __QuickVRManager__ to it. You'll see that many components are automatically added to this __GameObject__, but the important one is the first one, the __QuickVRManager__ component. You must change the __XR Mode__ field to __XR Plugin__. 
+If you are using __Unity 2020__ or later, you are ready to [Run the Scene](#run-the-scene). For __Unity 2019__, you will need an extra step. You have to add a new __GameObject__ in your scene and add the component __QuickVRManager__ to it. You'll see that many components are automatically added to this __GameObject__, but the important one is the first one, the __QuickVRManager__ component. You must change the __XR Mode__ field to __XR Plugin__. 
 
 [[img/Tutorials/t00/01_SceneSetup/04.png]]
 
