@@ -11,7 +11,7 @@
       <li>[[T00 Hello World]]</li>
       <li>[[T01 Workflow]]</li>
       <li>[[T02 InputManager]]</li>
-      <li>[[T05 Record and Playback]]</li>
+      <li>[[T03 Record and Playback]]</li>
     </ul>
   </li>
   <li>[[Workflow]]
