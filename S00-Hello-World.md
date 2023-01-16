@@ -6,7 +6,7 @@ Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > 
 
 [[img/Tutorials/t00/01_SceneSetup/02.png]]
 
-You can attach this script to any avatar that has been rigged as a __Humanoid__ and you will be automatically embodied on it. 
+In order to use this script on your own avatar, you only need to ensure that the avatar has been rigged as a __Humanoid__. 
 
 [[img/Tutorials/t00/01_SceneSetup/01.png]]
 
