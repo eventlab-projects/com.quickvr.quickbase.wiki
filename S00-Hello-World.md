@@ -1,18 +1,14 @@
-This tutorial presents a very simple application to test that the project has been set up correctly and the library is working. You can find the working example at __Packages > QuickVR.QuickBase > Runtime > Samples > 00_HelloWorld.__ 
+This tutorial presents the most basic scene you can have to test that the project has been set up correctly and the library is working. You can find the working example at 
 
 # Scene Setup
 
-Create a new empty scene. Drag & drop one of the default characters provided with the library. You can find them at __Packages > QuickVR.QuickBase > Runtime > Media > Avatars > 3DCharacterDummy > Models__. Choose either the __FemaleDummy__ or the __MaleDummy__. They are humanoid characters properly configured to work with QuickVR. 
-
-[[img/Tutorials/t00/01_SceneSetup/00.png]]
-
-If you want to use your own character, you just need to be sure that it is rigged as a Humanoid. 
-
-[[img/Tutorials/t00/01_SceneSetup/01.png]]
-
-Back into your scene hierarchy, select the character and add the __QuickUnityVR__ component. Set the __Hand Tracking Mode__ to __Controllers__. 
+Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > Samples > 00_HelloWorld.__ There you will find a __GameObject__ called __MaleDummy__, which is basically a generic humanoid avatar. It contains the __QuickUnityVR__ script on it. This is the main script you will use for body tracking. 
 
 [[img/Tutorials/t00/01_SceneSetup/02.png]]
+
+You can attach this script to any avatar that has been rigged as a __Humanoid__ and you will be automatically embodied on it. 
+
+[[img/Tutorials/t00/01_SceneSetup/01.png]]
 
 Drag and drop the prefab __pf_Mirror__ into the scene. 
 
