@@ -1,4 +1,4 @@
-This tutorial presents a very simple application to test that the project has been set up correctly and the library is working. You can find the working example at _Packages > QuickVR.QuickBase > Runtime > Samples > 00_HelloWorld._ 
+This tutorial presents a very simple application to test that the project has been set up correctly and the library is working. You can find the working example at __Packages > QuickVR.QuickBase > Runtime > Samples > 00_HelloWorld.__ 
 
 # Scene Setup
 
