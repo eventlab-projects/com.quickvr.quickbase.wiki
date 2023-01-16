@@ -10,7 +10,7 @@ If you want to use your own character, you just need to be sure that it is rigge
 
 [[img/Tutorials/t00/01_SceneSetup/01.png]]
 
-Back into your scene hierarchy, select the character and add the __QuickUnityVR__ component. Set the Hand Tracking Mode to __Controllers__. 
+Back into your scene hierarchy, select the character and add the __QuickUnityVR__ component. Set the __Hand Tracking Mode__ to __Controllers__. 
 
 [[img/Tutorials/t00/01_SceneSetup/02.png]]
 
