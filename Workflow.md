@@ -12,11 +12,11 @@ A __Stage__ (named __QuickStage__ following the QuickVR naming convention) can b
 
 Also there is an event triggered before and after the execution of these three main blocks. For example, if we want to do an action just after the StagesPre are finished, but before the StagesMain, we can do so by registering to the corresponding event.
 
-# QuickStages
+# Built-in QuickStages
 
-A _Stage_ (named _QuickStage_ following the QuickVR naming convention) can be seen as each one of the steps into we can subdivide the logic of our application. Each one of this step can be arbitrary complex and is the decision and responsibility of the programmer to subdivide the logic into the appropriate number of _QuickStages_. 
+There are some QuickStages already defined in QuickVR that can be used out of the box and offers different possibilities commonly used in many of our virtual experiences, like fading in and out the scene or additively loading scenes in background. But there are also other types of QuickStages that allow the creation of conditional blocks or loops.
 
-This is the list of _QuickStages_ already defined and ready to use with _QuickVR_:
+Next there is a list containing the most relevant __built-in QuickStages__. You can find all the implemented __QuickStages__ at __Packages > QuickVR.QuickBase > Runtime > QuickStages__. 
 
 * [[QuickStageBase]]
 * [[QuickStageHMDAdjustment]]
@@ -29,8 +29,8 @@ This is the list of _QuickStages_ already defined and ready to use with _QuickVR
 
 # Key points
 
-The _QuickBaseGameManager_ and _QuickStages_ approach offers us a highly customizable workflow: 
-* We can enable or disable stages by simply enabling or disabling the GameObject containing this stage. 
-* We can change the order of execution of a stage by simply moving the GameObject on the Hierarchy at the corresponding desired position. 
-* There are many stages already defined, like the ones used for the calibration, producing a fade of the screen, saving data, but also other types of stages that allows us to emulate an if or a loop. 
-* We can easily create our own _QuickStages_ by inheriting from an already defined _QuickStage_ if we want to customize its behavior, or from _[[QuickStageBase]]_, which is the base class of any _QuickStage_.
+The __QuickStages__ system introduced in __QuickVR__ offers a highly customizable workflow: 
+* We can enable or disable stages by simply enabling or disabling its __GameObject__. 
+* We can change the order of execution of a stage by simply moving the __GameObject__ on the __Hierarchy__ at the desired position. 
+* There are many stages already defined. 
+* we can inherit from any of the existing stages and override its behavior to adapt it to our specific needs, or create completely new stages by inheriting directly from __QuickStageBase__ which is the base stage from which any other stage inherits from.
