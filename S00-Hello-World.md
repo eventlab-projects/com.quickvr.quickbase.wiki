@@ -1,4 +1,4 @@
-This tutorial presents the most basic scene you can have to test that the project has been set up correctly and the library is working. You can find the working example at 
+This tutorial presents the most basic scene you can have to test that the project has been set up correctly and the library is working. 
 
 # Scene Setup
 
