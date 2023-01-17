@@ -10,7 +10,7 @@ In order to use this script on your own avatar, you only need to ensure that the
 
 [[img/Tutorials/t00/01_SceneSetup/01.png]]
 
-The scene contains another important __GameObject__ called __pf_Mirror__. This is a prefab that basically contains an script for producing planar reflections which works on any VR device. It is very useful on applications requiring embodiment, as it is demonstrated that seeing your virtual body moving syncrhonously with your movements greatly improves the __Body Ownership Illusion__ (BOI)__. 
+The scene contains another important __GameObject__ called __pf_Mirror__. This is a prefab that basically contains an script for producing planar reflections which works on any VR device. It is very useful on applications requiring embodiment, as it is demonstrated that seeing your virtual body moving syncrhonously with your movements greatly improves the __Body Ownership Illusion (BOI)__. 
 
 [[img/Tutorials/t00/01_SceneSetup/03.png]]
 
