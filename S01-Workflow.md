@@ -6,7 +6,7 @@ Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > 
 
 [[img/Tutorials/t01/00.png]]
 
-If you expand the _GameManager_ object you will see that the following structure has been automatically created:
+If you expand the _GameManager_ object you will see that the following structure:
 
 [[img/Tutorials/t01/00a.png]]
 
@@ -16,11 +16,13 @@ The GameObject _`__StagesPre__`_ is composed by the following stages:
 * __Calibration:__ The VR devices are calibrated taking the current direction that the participant is looking at as the forward vector reference. 
 * __FadeIn:__ The scene is faded-in gradually. 
 
-Next the stages on _`__StagesMain__`_ are executed. By default there is only one stage:
+Next the stages on _`__StagesMain__`_ are executed. This is where we defain the main logic of the application. 
 
-* __DeleteMe:__ This is a dummy stage with no specific logic and that never ends. As the name indicates, you want to delete this _GameObject_ and replace it with the _QuickStages_ defining the main logic of your application. 
+* __DeleteMe:__ This is a dummy stage with no specific logic and that never ends. As the name indicates, you can safely delete it and replace it with the __QuickStages__ defining the main logic of your application. On this sample we have simply disabled the __GameObject__. 
 
-Finally, the stages on _`__StagesPost__`_ are executed when the game is going to close. This happens when you press the _Esc_ key or you manually call the _Finish_ function in _QuickBaseGameManager_. By default it contains a single stage:
+* __Loop:__ For this sample we have created some very basic stages to demonstrate how the system works. The details are explained in the next section. 
+
+Finally, the stages on _`__StagesPost__`_ are executed when the game is going to close. By default it contains a single stage:
 
 * __FadeOut:__ The scene is gradually faded-out. 
 
