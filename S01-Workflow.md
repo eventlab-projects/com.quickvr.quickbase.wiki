@@ -2,7 +2,7 @@ In this tutorial we will take a first approach to the tool that _QuickVR_ offers
 
 # Scene Setup
 
-Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__. We have basically extended the scene shown in [[the first sample|S00 Hello World]], where we have added a new __GameObject__ called __GameManager__. It contains the component __QuickBaseGameManager__. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
+Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__. We have basically extended the scene shown in [[the first sample|S00 Hello World]], where we have added a new __GameObject__ called __GameManager__. It contains the component __QuickBaseGameManager__. 
 
 [[img/Tutorials/t01/00.png]]
 
