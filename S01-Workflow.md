@@ -1,8 +1,8 @@
-In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the [[logic workflow|Workflow]] of a VR application. You can find the working example at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__.
+In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the [[logic workflow|Workflow]] of a VR application. 
 
 # Scene Setup
 
-Create a new scene with an avatar ready for embodiment as explained in [[the first tutorial|T00 Hello World]]. Then create a new __GameObject__ on your scene and name it __GameManager__. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
+Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__. Create a new scene with an avatar ready for embodiment as explained in [[the first tutorial|T00 Hello World]]. Then create a new __GameObject__ on your scene and name it __GameManager__. Add the component _QuickBaseGameManager_. Press play, put on your HMD and follow the instructions appearing on the screen. Once the calibration process is finished, you will appear on the scene, but this time you are already calibrated. 
 
 [[img/Tutorials/t01/00.png]]
 
