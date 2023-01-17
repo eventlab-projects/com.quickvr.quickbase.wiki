@@ -1,4 +1,4 @@
-In this tutorial we will take a first approach to the tool that _QuickVR_ offers to manage the [[logic workflow|Workflow]] of a VR application. 
+In this tutorial we will take a first approach to the tool that __QuickVR__ offers to manage the [[logic workflow|Workflow]] of a VR application. 
 
 # Scene Setup
 
@@ -18,7 +18,7 @@ The _`GameObject`_ __StagesPre__ is composed by the following stages:
 
 Next the stages on __StagesMain__ are executed. This is where we defain the main logic of the application. 
 
-* __DeleteMe:__ This is a dummy stage with no specific logic and that never ends. As the name indicates, you can safely delete it and replace it with the stages defining the main logic of your application. On this sample we have simply disabled the _`__GameObject_`__. 
+* __DeleteMe:__ This is a dummy stage with no specific logic and that never ends. As the name indicates, you can safely delete it and replace it with the stages defining the main logic of your application. On this sample we have simply disabled the _`GameObject`_. 
 
 * __Loop:__ For this sample we have created some very basic stages to demonstrate how the system works. The details are explained in the next section. 
 
