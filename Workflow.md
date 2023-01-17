@@ -10,7 +10,7 @@ A __Stage__ (named __QuickStage__ following the QuickVR naming convention) can b
 
 * Finally, the __StagesPost__ contains the logic that we want to execute just before closing the application. For example, here we want to save some data to the disk or to the cloud that we have acquired during the execution of the application.
 
-Also there is an event triggered before and after the execution of these 3 main blocks, so for example, if we want to do an action just after the _StagesPre_ are finished, but before the _StagesMain_, we can do it by registering to the corresponding event.
+Also there is an event triggered before and after the execution of these three main blocks. For example, if we want to do an action just after the StagesPre are finished, but before the StagesMain, we can do so by registering to the corresponding event.
 
 # QuickStages
 
