@@ -4,11 +4,11 @@ A __Stage__ (named __QuickStage__ following the QuickVR naming convention) can b
 
 [[img/Workflow/00.jpg]]
 
-• The __StagesPre__ contains the logic that has to be executed when the application starts, and before the main logic of the application. Here we typically want to calibrate the existing VR devices or make sure that the HMD is correctly adjusted by displaying some text on the screen, so we make sure that the participant will see the scene clearly.
+* The __StagesPre__ contains the logic that has to be executed when the application starts, and before the main logic of the application. Here we typically want to calibrate the existing VR devices or make sure that the HMD is correctly adjusted by displaying some text on the screen, so we make sure that the participant will see the scene clearly.
 
-• The __StagesMain__ contains the main logic of the scene, what the application has to do.
+* The __StagesMain__ contains the main logic of the scene, what the application has to do.
 
-• Finally, the __StagesPost__ contains the logic that we want to execute just before closing the application. For example, here we want to save some data to the disk or to the cloud that we have acquired during the execution of the application.
+* Finally, the __StagesPost__ contains the logic that we want to execute just before closing the application. For example, here we want to save some data to the disk or to the cloud that we have acquired during the execution of the application.
 
 Also there is an event triggered before and after the execution of these 3 main blocks, so for example, if we want to do an action just after the _StagesPre_ are finished, but before the _StagesMain_, we can do it by registering to the corresponding event.
 
