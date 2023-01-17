@@ -2,7 +2,7 @@ In this tutorial we will take a first approach to the tool that _QuickVR_ offers
 
 # Scene Setup
 
-Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__. We have basically extended the scene shown in [[the first sample|S00 Hello World]], where we have added a new _`GameObject`_ called __GameManager__. It contains the _`__QuickBaseGameManager_`__ component. 
+Open the scene that you will find at __Packages > QuickVR.QuickBase > Runtime > Samples > 01_Workflow__. We have basically extended the scene shown in [[the first sample|S00 Hello World]], where we have added a new _`GameObject`_ called __GameManager__. It contains the _`QuickBaseGameManager`_ component. 
 
 [[img/Tutorials/t01/00.png]]
 
@@ -10,7 +10,7 @@ If you expand the __GameManager__ object you will see that the following structu
 
 [[img/Tutorials/t01/00a.png]]
 
-The _`_GameObject_`_ __StagesPre__ is composed by the following stages:
+The _`GameObject`_ __StagesPre__ is composed by the following stages:
 
 * __HMDAdjustment:__ Some text is displayed in order to verify that the HMD is correctly adjusted. 
 * __Calibration:__ The VR devices are calibrated taking the current direction that the participant is looking at as the forward vector reference. 
