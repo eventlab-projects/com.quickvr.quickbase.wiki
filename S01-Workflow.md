@@ -20,13 +20,13 @@ Next the stages on **\_\_StagesMain\_\_** are executed. This is where we defain 
 
 * __DeleteMe:__ This is a dummy stage with no specific logic and that never ends. As the name indicates, you can safely delete it and replace it with the stages defining the main logic of your application. On this sample we have simply disabled the _`GameObject`_. 
 
-* __Loop:__ For this sample we have created some very basic stages to demonstrate how the system works. The details are explained in the next section. 
+* __Loop:__ For this sample we have created some very basic stages to demonstrate how the system works. The details are explained in the section [Creating new Stages](#creating-new-stages). 
 
 Finally, the stages on **\_\_StagesPost\_\_** are executed when the game is going to close. By default it contains a single stage:
 
 * __FadeOut:__ The scene is gradually faded-out. 
 
-# Creating a new QuickStage
+# Creating new Stages
 
 Let’s see a step by step example by adding something to do on **\_\_StagesMain\_\_**. Imagine that the logic of our application is as follows: _“Wait for 3 seconds and then spawn a cube”_. 
 
