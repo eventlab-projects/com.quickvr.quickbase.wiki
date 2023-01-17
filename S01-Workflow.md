@@ -10,7 +10,7 @@ If you expand the __GameManager__ object you will see that the following structu
 
 [[img/Tutorials/t01/00a.png]]
 
-The _`GameObject`_ __\__StagesPre__\__ is composed by the following stages:
+The _`GameObject`_ __ \_\_StagesPre\_\_ __ is composed by the following stages:
 
 * __HMDAdjustment:__ Some text is displayed in order to verify that the HMD is correctly adjusted. 
 * __Calibration:__ The VR devices are calibrated taking the current direction that the participant is looking at as the forward vector reference. 
