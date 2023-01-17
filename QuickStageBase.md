@@ -9,13 +9,14 @@ There are three main functions that we have to take into consideration when crea
 Any class inheriting from __QuickStageBase__ exposes the following attributes:
 
 * __Max Time Out__: If this value is set to something > 0, the stage will automatically end after __Max Time Out__ seconds. If you set its value to -1, the execution flow will remain on this stage and it will never end unless you manually call the _Finish_ method. You usually don't want this, but it is useful in some circumstances for example when debugging or when you intentionally want to keep the execution flow here for any reason. 
-* __Press Key To Finish__: If this attribute is set to true, the stage won't finish until the user presses the _InputManager.DEFAULT_BUTTON_CONTINUE_. 
+* __Press Key To Finish__: If this attribute is set to true, the stage won't finish until the user presses the __InputManager.DEFAULT_BUTTON_CONTINUE__. 
+* __Avoidable__: If this attribute is set to true, you can prematurely finish the execution of this stage by pressing the __InputManager.DEFAULT_BUTTON_CANCEL__. This is used mainly for debugging purposes. 
 
-Some times an stage requires some instructions for the user describing what he has to do. The following attributes controls this:
+Sometimes a stage requires some instructions for the user describing what he has to do. The following attributes controls this:
 
-* __Instructions Spanish__: The list of audio instructions to be played when the stage begins if the _PlayerPref Language_ has been set to SPANISH.
-* __Instructions English__: The list of audio instructions to be played when the stage begins if the _PlayerPref Language_ has been set to ENGLISH. 
-* __Instructions Audio Source__: Use this attribute to define a custom [_AudioSource_](https://docs.unity3d.com/ScriptReference/AudioSource.html) to play the instructions. If you let it in blank, a default 2D _AudioSource_ will be used. This is useful for example, if you have another avatar in the scene with its own _AudioSource_ that is giving the instructions to you. 
+* __Instructions Spanish__: The list of audio instructions to be played when the stage begins if the __PlayerPref Language__ has been set to __Spanish__.
+* __Instructions English__: The list of audio instructions to be played when the stage begins if the __PlayerPref Language__ has been set to __English__. 
+* __Instructions Audio Source__: Use this attribute to define a custom [AudioSource](https://docs.unity3d.com/ScriptReference/AudioSource.html) to play the instructions. This is useful for example, if you have another avatar in the scene with its own __AudioSource__ that is giving the instructions to you. If you let it in blank, a default 2D __AudioSource__ will be used.
 * __Instructions Volume__: The volume of the instructions when played. 
 * __Instructions Time Pause__: The rest time from instruction to instruction. 
 
