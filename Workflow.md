@@ -2,6 +2,8 @@ The QuickVR library offers a tool to easily create and manipulate the workflow o
 
 A __Stage__ (named __QuickStage__ following the QuickVR naming convention) can be seen as each one of the steps into which we can subdivide the logic of our application. Each one of these steps can be arbitrarily complex and it is the developer’s decision and responsibility to subdivide the logic into the appropriate number of __QuickStages__. Those logic pieces are grouped together into three different main blocks, as depicted in the following figure. 
 
+[[img/Workflow/00.jpg]]
+
 # QuickBaseGameManager
 
 The QuickVR library offers a tool to easily create and manipulate the workflow of our application. The _QuickBaseGameManager_ is basically the main of our application, the entry point. It subdivides the logic of the application into 3 main blocks:
